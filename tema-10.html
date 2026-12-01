@@ -1,18 +1,16 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>T10 Realimentación · Electrónica Analógica · Apuntes</title>
-<meta name="description" content="Electrónica Analógica (GIEyA): tema 10, Realimentación">
-
-
+<meta content="Electrónica Analógica (GIEyA): tema 10, Realimentación" name="description"/>
 <script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="style.css?v=20261201d">
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -101,42 +99,80 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#8a6a12">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Analógica">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#8a6a12" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Analógica" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2023-09">2023/24</time> (transparencias de las ocho unidades, apuntes, boletines de ejercicios resueltos, prácticas y exámenes de 2022 a 2024) · página creada en noviembre de 2026</p></div>
-<div class="crumb"><a href="index.html">Electrónica Analógica</a><span class="sep">›</span><span>Transistores, realimentación y potencia</span><span class="sep">›</span><span>T10 · Realimentación</span></div><a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<div class="crumb"><a href="index.html">Electrónica Analógica</a><span class="sep">›</span><span>Transistores, realimentación y potencia</span><span class="sep">›</span><span>T10 · Realimentación</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav aria-label="Índice" class="toc"><a href="index.html" style="--tc:var(--c0)">Portada</a><div class="grp">Empezar</div><a href="index.html#cero" style="--tc:var(--c0)">Empieza aquí desde cero</a><a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a><a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a><div class="grp">El amplificador operacional</div><a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los amplificadores</a><a href="tema-02.html" style="--tc:var(--c3)">T2 El amplificador operacional ideal</a><a href="tema-03.html" style="--tc:var(--c4)">T3 Aplicaciones lineales del operacional</a><a href="tema-04.html" style="--tc:var(--c5)">T4 Aplicaciones no lineales</a><a href="tema-05.html" style="--tc:var(--c6)">T5 El amplificador operacional real</a><div class="grp">Respuesta en frecuencia</div><a href="tema-06.html" style="--tc:var(--c7)">T6 Diagramas de Bode y filtros</a><a href="tema-07.html" style="--tc:var(--c8)">T7 Cuadripolos</a><a href="tema-08.html" style="--tc:var(--c1)">T8 Respuesta en frecuencia de amplificadores con transistores</a><div class="grp">Transistores, realimentación y potencia</div><a href="tema-09.html" style="--tc:var(--c2)">T9 Modelo en pequeña señal del BJT y del FET</a><a href="tema-10.html" class="on" aria-current="page" style="--tc:var(--c3)">T10 Realimentación</a><a href="tema-11.html" style="--tc:var(--c4)">T11 Circuitos osciladores</a><a href="tema-12.html" style="--tc:var(--c5)">T12 Amplificadores de potencia</a><div class="grp">Practicar</div><a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a><a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a><a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a><a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y simulación</a><a href="formulario.html" style="--tc:var(--c8)">Formulario</a></nav>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">El amplificador operacional</div>
+<a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los amplificadores</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 El amplificador operacional ideal</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Aplicaciones lineales del operacional</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Aplicaciones no lineales</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 El amplificador operacional real</a>
+<div class="grp">Respuesta en frecuencia</div>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Diagramas de Bode y filtros</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Cuadripolos</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Respuesta en frecuencia de amplificadores con transistores</a>
+<div class="grp">Transistores, realimentación y potencia</div>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Modelo en pequeña señal del BJT y del FET</a>
+<a aria-current="page" class="cur" href="tema-10.html" style="--tc:var(--c3)">T10 Realimentación</a>
+<a href="tema-11.html" style="--tc:var(--c4)">T11 Circuitos osciladores</a>
+<a href="tema-12.html" style="--tc:var(--c5)">T12 Amplificadores de potencia</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a>
+<a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y simulación</a>
+</nav>
 <main>
 <section class="sec tema" style="--tc:var(--c3);--tcs:var(--c3s)">
-<div class="sh"><span aria-hidden="true" class="badge">10</span><div class="shx"><p class="kick">Transistores, realimentación y potencia · Tema 10</p><h2 id="t10">Realimentación</h2><div class="tags"><span class="tag">Transistores, realimentación y potencia</span><span class="tag">2.º parcial</span></div></div></div>
-<div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> entender qué mejora y qué empeora la realimentación negativa, manejar la fórmula de la ganancia realimentada, reconocer las cuatro topologías y saber cuándo un lazo se vuelve inestable.</p>
+<div class="sh"><span aria-hidden="true" class="badge">10</span><div class="shx"><p class="kick">Transistores, realimentación y potencia · Tema 10</p><h2 id="t10">Realimentación</h2><div class="tags"><span class="tag">Transistores, realimentación y potencia</span><span class="tag">2.º parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Qué compras y qué pagas:</b> La realimentación negativa es el mejor negocio de la electrónica analógica: se entrega ganancia, que sobra, a cambio de todo lo que falta.</li><li><b>La ecuación del lazo:</b> Si Aβ≫1, entonces A<sub>f</sub>≈1/β: la ganancia deja de depender del amplificador y pasa a depender solo de la red de realimentación , que son resistencias.</li><li><b>Las cuatro topologías:</b> Regla mnemotécnica: se estabiliza lo que se muestrea .</li><li><b>Estabilidad: cuándo se convierte en oscilador:</b> A y β son complejos y dependen de la frecuencia.</li><li><b>Realimentación positiva: no siempre es un error:</b> Si se devuelve sumando , la ganancia se multiplica por 1/(1-Aβ).</li></ul><div class="go"><a href="reels.html#r-t10-1">▶ Reels del tema →</a></div></div>
+<details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> entender qué mejora y qué empeora la realimentación negativa, manejar la fórmula de la ganancia realimentada, reconocer las cuatro topologías y saber cuándo un lazo se vuelve inestable.</p>
 <p class="lede">Realimentar es <b>devolver a la entrada una parte de la salida</b>. Si se devuelve restando, es realimentación <b>negativa</b>: la ganancia baja, pero casi todo lo demás mejora.</p>
 <p class="run"><b>Fórmula básica:</b> con ganancia de lazo abierto \(A\) y factor de realimentación \(\beta\) (la fracción devuelta):</p>
-</div>
+</div></div></details>
 <details class="nom"><summary><span aria-hidden="true" class="nom-ic">Aa</span>Nomenclatura del tema 10 <span class="src">6 símbolos</span></summary><div class="inner">
 <div class="tw"><table><tr><th>Símbolo</th><th>Qué significa</th><th>Unidades · ejemplo</th></tr><tr><td class="sym">A</td><td>Ganancia en lazo abierto</td><td class="u">adimensional</td></tr><tr><td class="sym">β</td><td>Fracción de salida devuelta</td><td class="u">adimensional (0 a 1)</td></tr><tr><td class="sym">Aβ</td><td>Ganancia de lazo</td><td class="u">adimensional; «desensibilización» 1+Aβ</td></tr><tr><td class="sym">A_f</td><td>Ganancia realimentada A/(1+Aβ)</td><td class="u">adimensional</td></tr><tr><td class="sym">GBW</td><td>Producto ganancia-ancho de banda</td><td class="u">Hz; constante en un AO</td></tr><tr><td class="sym">MF</td><td>Margen de fase</td><td class="u">grados; &gt; 45° para no oscilar</td></tr></table></div></div></details>
-<!--amp1--><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Qué compras y qué pagas</p><p class="lede">La realimentación negativa es el mejor negocio de la electrónica analógica: se entrega ganancia, que sobra, a cambio de todo lo que falta.</p>
+<!--amp1--><details class="fold"><summary>Explicación ampliada <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Qué compras y qué pagas</p><p class="lede">La realimentación negativa es el mejor negocio de la electrónica analógica: se entrega ganancia, que sobra, a cambio de todo lo que falta.</p>
 <div class="tw"><table><tr><th>Magnitud</th><th>Efecto</th></tr><tr><td>Ganancia</td><td>Se divide por 1+Aβ</td></tr><tr><td>Ancho de banda</td><td>Se multiplica por 1+Aβ</td></tr><tr><td>Distorsión y ruido del propio amplificador</td><td>Se dividen por 1+Aβ</td></tr><tr><td>Sensibilidad a β del transistor, a la temperatura</td><td>Se divide por 1+Aβ</td></tr><tr><td>Impedancias</td><td>×(1+Aβ) o ÷(1+Aβ) según la topología</td></tr><tr><td>Estabilidad</td><td><b>Empeora</b>: puede oscilar</td></tr></table></div><p>El <b>producto ganancia por ancho de banda</b> se mantiene constante: \(A_f\cdot BW_f=A\cdot BW\). Por eso en la hoja de características de un operacional se da un único número, el GBW, y de ahí se saca el ancho de banda de cualquier montaje: un AO con GBW = 1 MHz configurado con ganancia 100 llega a 10 kHz.</p>
 <div class="box trap deepnote"><b>Cuidado.</b> El ruido que entra <b>con la señal</b> no se reduce: la realimentación solo corrige lo que genera el propio amplificador dentro del lazo. Es una confusión muy frecuente en las preguntas de teoría.</div>
-</div><!--/amp1--><!--manim:ea-t10--><figure class="fig manim-fig" id="anim-ea-t10"><p class="ft">Animación · Ganancia con realimentación</p><div class="manim" data-anim="ea-t10"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t10-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+</div></div></details><!--/amp1--><!--manim:ea-t10--><figure class="fig manim-fig" id="anim-ea-t10"><p class="ft">Animación · Ganancia con realimentación</p><div class="manim" data-anim="ea-t10"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
+<!--deep--><details class="fold" id="t10-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>La ecuación del lazo</h4>
 <p>Con el sumador restando, la señal de error es \(x_e=x_i-\beta x_o\) y la salida \(x_o=Ax_e\). Sustituyendo:</p>
 <div class="eqd">\[A_f=\frac{x_o}{x_i}=\frac{A}{1+A\beta}\]</div>
@@ -157,16 +193,18 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <h4><span class="hn">4</span>Realimentación positiva: no siempre es un error</h4>
 <p>Si se devuelve <b>sumando</b>, la ganancia se multiplica por \(1/(1-A\beta)\). El circuito deja de ser lineal y se vuelve biestable o oscilante. Lejos de ser un fallo, es la base de:</p>
 <ul><li>El <b>disparador de Schmitt</b> (tema 4): histéresis frente al ruido.</li><li>Los <b>osciladores</b> del tema 11, donde la condición \(A\beta=1\) es justo lo que se busca.</li><li>Los <b>multivibradores</b> y el 555.</li></ul>
-</div><!--/deep--><h3 id="t10-ejercicios">Ejercicios tipo, paso a paso</h3><details class="paso"><summary><span class="pn">1</span>A = 10 000, β = 0,01. Ganancia realimentada y desensibilización.</summary><div class="inner"><p>\(A\beta=100\); \(A_f=10000/101=99{,}0\), muy cerca de \(1/\beta=100\). Si \(A\) se duplica a 20 000: \(A_f=20000/201=99{,}5\), solo un 0,5 % más. La ganancia ha pasado a depender de las resistencias.</p></div></details><details class="paso"><summary><span class="pn">2</span>Operacional con GBW = 1 MHz montado como no inversor de ganancia 20.</summary><div class="inner"><p>\(BW=GBW/A_f=10^6/20=50\) kHz. Con ganancia 100 bajaría a 10 kHz, y como seguidor (ganancia 1) llegaría al megahercio entero.</p></div></details><details class="paso"><summary><span class="pn">3</span>Amplificador con 10 % de distorsión en lazo abierto, A = 1000, β = 0,1.</summary><div class="inner"><p>\(1+A\beta=101\). La distorsión generada dentro del lazo baja a \(10\,\%/101=0{,}099\,\%\). La ganancia, eso sí, cae de 1000 a 9,9.</p></div></details><details class="paso"><summary><span class="pn">4</span>¿Es estable un lazo cuyo |Aβ| cruza 0 dB con fase −135°?</summary><div class="inner"><p>Margen de fase \(=180-135=45^\circ\). Es el límite aceptable: estable, pero con sobreoscilación apreciable en la respuesta al escalón. Con −160° (MF = 20°) repicaría mucho, y con −180° oscilaría.</p></div></details>
+</div><!--/deep--></div></details><h3 id="t10-ejercicios">Ejercicios tipo, paso a paso</h3><details class="paso"><summary><span class="pn">1</span>A = 10 000, β = 0,01. Ganancia realimentada y desensibilización.</summary><div class="inner"><p>\(A\beta=100\); \(A_f=10000/101=99{,}0\), muy cerca de \(1/\beta=100\). Si \(A\) se duplica a 20 000: \(A_f=20000/201=99{,}5\), solo un 0,5 % más. La ganancia ha pasado a depender de las resistencias.</p></div></details><details class="paso"><summary><span class="pn">2</span>Operacional con GBW = 1 MHz montado como no inversor de ganancia 20.</summary><div class="inner"><p>\(BW=GBW/A_f=10^6/20=50\) kHz. Con ganancia 100 bajaría a 10 kHz, y como seguidor (ganancia 1) llegaría al megahercio entero.</p></div></details><details class="paso"><summary><span class="pn">3</span>Amplificador con 10 % de distorsión en lazo abierto, A = 1000, β = 0,1.</summary><div class="inner"><p>\(1+A\beta=101\). La distorsión generada dentro del lazo baja a \(10\,\%/101=0{,}099\,\%\). La ganancia, eso sí, cae de 1000 a 9,9.</p></div></details><details class="paso"><summary><span class="pn">4</span>¿Es estable un lazo cuyo |Aβ| cruza 0 dB con fase −135°?</summary><div class="inner"><p>Margen de fase \(=180-135=45^\circ\). Es el límite aceptable: estable, pero con sobreoscilación apreciable en la respuesta al escalón. Con −160° (MF = 20°) repicaría mucho, y con −180° oscilaría.</p></div></details>
 <h3 id="t10-trucos">Trucos de examen y errores típicos</h3><div class="deep"><div class="box key deepnote"><b>Truco.</b> Todo el tema cabe en \(1+A\beta\). Calcula ese número primero: la ganancia se divide por él, el ancho de banda se multiplica, la distorsión se divide.</div><div class="box key deepnote"><b>Truco.</b> Si \(A\beta\gg1\), \(A_f\approx1/\beta\). Para un no inversor, \(\beta=R_1/(R_1+R_f)\), así que \(A_f\approx1+R_f/R_1\): la fórmula de siempre sale sola.</div><div class="box key deepnote"><b>Truco.</b> Ancho de banda de cualquier montaje con operacional: \(BW=GBW/A_f\). Una división y ya está.</div><div class="box key deepnote"><b>Truco.</b> Topologías: <b>se estabiliza lo que se muestrea</b>. Muestreo de tensión → Z de salida baja; de corriente → Z de salida alta. Conexión en serie a la entrada → Z de entrada alta; en paralelo → baja.</div><div class="box key deepnote"><b>Truco.</b> Margen de fase = 180° menos la fase de \(A\beta\) donde el módulo cruza 0 dB. Por debajo de 45° sobreoscila; en 0° oscila.</div><div class="box trap deepnote"><b>Error típico.</b> Creer que la realimentación reduce el ruido de la señal de entrada. Solo reduce lo que genera el amplificador <b>dentro</b> del lazo.</div><div class="box trap deepnote"><b>Error típico.</b> Confundir \(\beta\) de realimentación con la \(\beta\) del transistor. En este tema son cosas distintas; escribe \(h_{fe}\) para la del transistor si te lías.</div><div class="box trap deepnote"><b>Error típico.</b> Pensar que más realimentación siempre es mejor. Cuanto mayor es \(\beta\), más cerca está el lazo de la inestabilidad: el seguidor (β = 1) es el caso más delicado.</div></div>
 </section>
-<nav class="pager" aria-label="Páginas"><a href="tema-09.html"><small>← Anterior</small>T9 · Modelo en pequeña señal del BJT y del FET</a><a class="nx" href="tema-11.html"><small>Siguiente →</small>T11 · Circuitos osciladores</a></nav>
+<nav aria-label="Páginas" class="pager"><a href="tema-09.html"><small>← Anterior</small>T9 · Modelo en pequeña señal del BJT y del FET</a><a class="nx" href="tema-11.html"><small>Siguiente →</small>T11 · Circuitos osciladores</a></nav>
 <p class="inicio" style="margin:36px 0 8px;text-align:center;font-size:13px;color:var(--muted)">Guía no oficial de Electrónica Analógica (GIEyA) · Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p>
 </main>
 </div>
 <script src="app.js"></script>
 <script src="sims.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>

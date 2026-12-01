@@ -1,18 +1,16 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>T4 Aplicaciones no lineales · Electrónica Analógica · Apuntes</title>
-<meta name="description" content="Electrónica Analógica (GIEyA): tema 4, Aplicaciones no lineales">
-
-
+<meta content="Electrónica Analógica (GIEyA): tema 4, Aplicaciones no lineales" name="description"/>
 <script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="style.css?v=20261201d">
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -101,34 +99,72 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#8a6a12">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Analógica">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#8a6a12" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Analógica" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2023-09">2023/24</time> (transparencias de las ocho unidades, apuntes, boletines de ejercicios resueltos, prácticas y exámenes de 2022 a 2024) · página creada en noviembre de 2026</p></div>
-<div class="crumb"><a href="index.html">Electrónica Analógica</a><span class="sep">›</span><span>El amplificador operacional</span><span class="sep">›</span><span>T4 · Aplicaciones no lineales</span></div><a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<div class="crumb"><a href="index.html">Electrónica Analógica</a><span class="sep">›</span><span>El amplificador operacional</span><span class="sep">›</span><span>T4 · Aplicaciones no lineales</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav aria-label="Índice" class="toc"><a href="index.html" style="--tc:var(--c0)">Portada</a><div class="grp">Empezar</div><a href="index.html#cero" style="--tc:var(--c0)">Empieza aquí desde cero</a><a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a><a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a><div class="grp">El amplificador operacional</div><a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los amplificadores</a><a href="tema-02.html" style="--tc:var(--c3)">T2 El amplificador operacional ideal</a><a href="tema-03.html" style="--tc:var(--c4)">T3 Aplicaciones lineales del operacional</a><a href="tema-04.html" class="on" aria-current="page" style="--tc:var(--c5)">T4 Aplicaciones no lineales</a><a href="tema-05.html" style="--tc:var(--c6)">T5 El amplificador operacional real</a><div class="grp">Respuesta en frecuencia</div><a href="tema-06.html" style="--tc:var(--c7)">T6 Diagramas de Bode y filtros</a><a href="tema-07.html" style="--tc:var(--c8)">T7 Cuadripolos</a><a href="tema-08.html" style="--tc:var(--c1)">T8 Respuesta en frecuencia de amplificadores con transistores</a><div class="grp">Transistores, realimentación y potencia</div><a href="tema-09.html" style="--tc:var(--c2)">T9 Modelo en pequeña señal del BJT y del FET</a><a href="tema-10.html" style="--tc:var(--c3)">T10 Realimentación</a><a href="tema-11.html" style="--tc:var(--c4)">T11 Circuitos osciladores</a><a href="tema-12.html" style="--tc:var(--c5)">T12 Amplificadores de potencia</a><div class="grp">Practicar</div><a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a><a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a><a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a><a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y simulación</a><a href="formulario.html" style="--tc:var(--c8)">Formulario</a></nav>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">El amplificador operacional</div>
+<a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los amplificadores</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 El amplificador operacional ideal</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Aplicaciones lineales del operacional</a>
+<a aria-current="page" class="cur" href="tema-04.html" style="--tc:var(--c5)">T4 Aplicaciones no lineales</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 El amplificador operacional real</a>
+<div class="grp">Respuesta en frecuencia</div>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Diagramas de Bode y filtros</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Cuadripolos</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Respuesta en frecuencia de amplificadores con transistores</a>
+<div class="grp">Transistores, realimentación y potencia</div>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Modelo en pequeña señal del BJT y del FET</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Realimentación</a>
+<a href="tema-11.html" style="--tc:var(--c4)">T11 Circuitos osciladores</a>
+<a href="tema-12.html" style="--tc:var(--c5)">T12 Amplificadores de potencia</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a>
+<a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y simulación</a>
+</nav>
 <main>
 <section class="sec tema" style="--tc:var(--c5);--tcs:var(--c5s)">
-<div class="sh"><span aria-hidden="true" class="badge">4</span><div class="shx"><p class="kick">El amplificador operacional · Tema 4</p><h2 id="t4">Aplicaciones no lineales</h2><div class="tags"><span class="tag">El amplificador operacional</span><span class="tag">1.er parcial</span></div></div></div>
-<div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> analizar comparadores, disparadores de Schmitt, comparadores de ventana y circuitos con diodos, y dibujar las formas de onda de salida.</p><ul>
+<div class="sh"><span aria-hidden="true" class="badge">4</span><div class="shx"><p class="kick">El amplificador operacional · Tema 4</p><h2 id="t4">Aplicaciones no lineales</h2><div class="tags"><span class="tag">El amplificador operacional</span><span class="tag">1.er parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Comparador: el operacional sin realimentación negativa:</b> Sin realimentación negativa (o con la señal comparada directamente), el operacional satura : si v<sup>+</sup>&gt;v<sup>-</sup> la salida va a +V<sub>sat</sub> y si no, a…</li><li><b>Umbrales del Schmitt paso a paso:</b> Para obtener los umbrales: (1) supón la salida en +V<sub>sat</sub> y calcula la tensión en la entrada +: es el umbral superior V<sub>TH</sub> (la salida cambiará…</li></ul><div class="go"><a href="reels.html#r-t4-1">▶ Reels del tema →</a></div></div>
+<details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> analizar comparadores, disparadores de Schmitt, comparadores de ventana y circuitos con diodos, y dibujar las formas de onda de salida.</p><ul>
 <li>Cuando el operacional trabaja <b>sin realimentación</b> o con <b>realimentación positiva</b>, la regla \(v^{+}=v^{-}\) deja de valer y la salida sólo puede estar en uno de dos valores: \(+V_{sat}\) o \(-V_{sat}\). El circuito ya no amplifica, <b>compara</b>.</li>
-<li>Un <b>comparador</b> simple pone la salida a \(+V_{sat}\) si \(v^{+}>v^{-}\) y a \(-V_{sat}\) si \(v^{+}<v^{-}\). Con la referencia en la entrada inversora es un comparador <b>no inversor</b>; con la señal en la inversora, <b>inversor</b>.</li>
+<li>Un <b>comparador</b> simple pone la salida a \(+V_{sat}\) si \(v^{+}&gt;v^{-}\) y a \(-V_{sat}\) si \(v^{+}<v^{-}\). <b="" comparador="" con="" en="" entrada="" es="" inversora="" la="" referencia="" un="">no inversor; con la señal en la inversora, <b>inversor</b>.</v^{-}\).></li>
 <li>El problema del comparador simple aparece con señales ruidosas: cerca del punto de cruce, el ruido hace que la salida <b>conmute muchas veces</b> en lugar de una. En un sistema digital eso se traduce en pulsos espurios.</li>
 <li>La solución es el <b>disparador de Schmitt</b>: se añade <b>realimentación positiva</b>, de modo que el umbral de conmutación <b>depende del estado de la salida</b>. Hay dos umbrales, \(V_{TH}\) para subir y \(V_{TL}\) para bajar, y la diferencia entre ellos es la <b>histéresis</b>. Mientras el ruido sea menor que la histéresis, no hay conmutaciones falsas.</li>
 <li>En el Schmitt <b>inversor</b>, la señal entra por la patilla (−) y la realimentación positiva forma un divisor desde la salida; los umbrales salen simétricos y pequeños. En el <b>no inversor</b>, la señal entra por la (+) a través de \(R_1\) y la realimentación llega por \(R_2\); los umbrales son \(\pm V_{sat}R_1/R_2\).</li>
@@ -136,25 +172,24 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <li>Los <b>circuitos con diodos</b> y AO corrigen el defecto del diodo suelto: su caída de 0,6 V. Con el diodo dentro del lazo de realimentación, el AO «se come» esa caída y se consigue un <b>rectificador de precisión</b> capaz de rectificar señales de milivoltios.</li>
 <li>Los <b>diodos Zéner</b> en la realimentación <b>limitan</b> la salida a un valor fijo: en lugar de saturar en \(\pm V_{sat}\), la salida se queda en \(\pm(V_Z+0{,}6)\) o en los valores que fijen los Zéner. Con dos Zéner distintos, los dos niveles de salida son distintos, que es justo lo que pide el examen tipo.</li>
 <li>Combinando un Schmitt con un integrador se obtiene un <b>generador de onda cuadrada y triangular</b>, que es el oscilador de relajación clásico.</li>
-</ul></div>
+</ul></div></div></details>
 <details class="nom"><summary><span aria-hidden="true" class="nom-ic">Aa</span>Nomenclatura del tema 4 <span class="src">8 entradas</span></summary><div class="inner">
 <div class="tw"><table><tr><th>Símbolo</th><th>Significado</th><th>Unidad · nota</th></tr><tr><td class="sym">VTH</td><td>umbral superior</td><td class="u">V</td></tr><tr><td class="sym">VTL</td><td>umbral inferior</td><td class="u">V</td></tr><tr><td class="sym">histéresis</td><td>VTH − VTL</td><td class="u">V</td></tr><tr><td class="sym">Schmitt</td><td>comparador con histéresis</td><td class="u"></td></tr><tr><td class="sym">Vz</td><td>tensión Zéner</td><td class="u">limita la salida</td></tr><tr><td class="sym">ventana</td><td>dos comparadores</td><td class="u">detecta un intervalo</td></tr><tr><td class="sym">rectificador de precisión</td><td>diodo dentro del lazo</td><td class="u"></td></tr><tr><td class="sym">ciclo de trabajo</td><td>fracción del periodo en alto</td><td class="u">%</td></tr></table></div></div></details>
 <figure class="fig"><p class="ft">Figura interactiva - comparador, Schmitt e histeresis con formas de onda</p><div data-sim="schmitt"></div><figcaption>Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.</figcaption></figure>
-<!--amp1--><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Comparador: el operacional sin realimentación negativa</p><p class="lede">Sin realimentación negativa (o con la señal comparada directamente), el operacional <b>satura</b>: si \(v^+>v^-\) la salida va a \(+V_{sat}\) y si no, a \(-V_{sat}\). Es un <b>comparador</b>: una decisión de 1 bit. Con una referencia \(V_{ref}\), la salida cambia cuando la señal cruza ese valor. Problema: con ruido, la señal cruza varias veces el umbral y la salida «tiembla». La solución es la <b>histéresis</b>: <b>realimentación positiva</b> (la salida influye en la entrada \(+\)), de modo que el umbral cambia según el estado de la salida. Esto es el <b>disparador de Schmitt</b>. Las reglas de oro no valen aquí (no hay realimentación negativa): el análisis es por estados.</p><p class="ft">Umbrales del Schmitt paso a paso</p><p>Para obtener los umbrales: <b>(1)</b> supón la salida en \(+V_{sat}\) y calcula la tensión en la entrada \(+\): es el umbral superior \(V_{TH}\) (la salida cambiará cuando la señal lo cruce); <b>(2)</b> repite con \(-V_{sat}\): umbral inferior \(V_{TL}\). En el <b>Schmitt inversor</b> (señal en la entrada \(-\)): \(V_{TH}=V_{sat}\frac{R_1}{R_1+R_2}\), \(V_{TL}=-V_{TH}\). En el <b>no inversor</b>: \(V_{TH}=V_{sat}\frac{R_1}{R_2}\). La <b>histéresis</b> \(V_H=V_{TH}-V_{TL}\) debe ser mayor que el ruido. Con una referencia \(V_{ref}\) distinta de cero, los umbrales se desplazan pero la anchura de la histéresis no cambia. Con dos Zéner en oposición, la salida se limita a \(\pm(V_Z+V_D)\) en vez de \(\pm V_{sat}\).</p></div><!--/amp1--><!--manim:ea-t4--><figure class="fig manim-fig" id="anim-ea-t4"><p class="ft">Animación · Comparador con histéresis</p><div class="manim" data-anim="ea-t4"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t4-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+<!--amp1--><details class="fold"><summary>Explicación ampliada <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Comparador: el operacional sin realimentación negativa</p><p class="lede">Sin realimentación negativa (o con la señal comparada directamente), el operacional <b>satura</b>: si \(v^+&gt;v^-\) la salida va a \(+V_{sat}\) y si no, a \(-V_{sat}\). Es un <b>comparador</b>: una decisión de 1 bit. Con una referencia \(V_{ref}\), la salida cambia cuando la señal cruza ese valor. Problema: con ruido, la señal cruza varias veces el umbral y la salida «tiembla». La solución es la <b>histéresis</b>: <b>realimentación positiva</b> (la salida influye en la entrada \(+\)), de modo que el umbral cambia según el estado de la salida. Esto es el <b>disparador de Schmitt</b>. Las reglas de oro no valen aquí (no hay realimentación negativa): el análisis es por estados.</p><p class="ft">Umbrales del Schmitt paso a paso</p><p>Para obtener los umbrales: <b>(1)</b> supón la salida en \(+V_{sat}\) y calcula la tensión en la entrada \(+\): es el umbral superior \(V_{TH}\) (la salida cambiará cuando la señal lo cruce); <b>(2)</b> repite con \(-V_{sat}\): umbral inferior \(V_{TL}\). En el <b>Schmitt inversor</b> (señal en la entrada \(-\)): \(V_{TH}=V_{sat}\frac{R_1}{R_1+R_2}\), \(V_{TL}=-V_{TH}\). En el <b>no inversor</b>: \(V_{TH}=V_{sat}\frac{R_1}{R_2}\). La <b>histéresis</b> \(V_H=V_{TH}-V_{TL}\) debe ser mayor que el ruido. Con una referencia \(V_{ref}\) distinta de cero, los umbrales se desplazan pero la anchura de la histéresis no cambia. Con dos Zéner en oposición, la salida se limita a \(\pm(V_Z+V_D)\) en vez de \(\pm V_{sat}\).</p></div></div></details><!--/amp1--><!--manim:ea-t4--><figure class="fig manim-fig" id="anim-ea-t4"><p class="ft">Animación · Comparador con histéresis</p><div class="manim" data-anim="ea-t4"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
+<!--deep--><details class="fold" id="t4-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <h4><span class="hn">1</span>Comparador</h4>
 <div class="box key deepnote"><b>Idea clave.</b> un comparador compara dos tensiones y da una salida digital (alta o baja). No tiene realimentación negativa: se usa en lazo abierto, y el operacional satura.</div>
-<div class="eqd">\[v_o=V_{sat+}\ \text{si}\ v_+>v_-\qquad v_o=V_{sat-}\ \text{si}\ v_+<v_-\]</div>
+<div class="eqd">\[v_o=V_{sat+}\ \text{si}\ v_+&gt;v_-\qquad v_o=V_{sat-}\ \text{si}\ v_+<v_-\]< div="">
 <details class="dem"><summary><span class="pn">∴</span>Comparador con histéresis (Schmitt)</summary><div class="inner"><p>Con realimentación positiva, el comparador tiene dos umbrales distintos según la dirección del cambio. Así evita que el ruido haga oscilar la salida cerca del umbral.</p>
 <div class="eqd">\[V_{U}=\frac{R_1}{R_1+R_2}\,V_{sat}\qquad\text{ancho de histéresis}=2\,V_U\]</div></div></details>
 <h4><span class="hn">2</span>Rectificador de precisión</h4>
 <p>Con un diodo dentro del lazo de realimentación, el operacional rectifica señales de pocos milivoltios sin la caída de 0,7 V del diodo.</p>
 <div class="box trap deepnote"><b>Cuidado.</b> Un diodo en el lazo de realimentación actúa como interruptor. Con ello se elimina la caída del diodo, pero hay que vigilar la saturación.</div>
-</div><!--/deep--><h3 id="t4-formulas">Fórmulas y conceptos que hay que saber</h3>
+</v_-\]<></div><!--/deep--><h3 id="t4-formulas">Fórmulas y conceptos que hay que saber</h3>
 <div class="box key"><ul>
 <li><b>Comparador simple</b> con referencia \(V_{ref}\) en la entrada inversora:</li></ul>
-\[v_o=\begin{cases}+V_{sat}&\text{si }v_i>V_{ref}\\ -V_{sat}&\text{si }v_i<V_{ref}\end{cases}\]
-<ul><li><b>Schmitt inversor</b> (señal en la (−), divisor \(R_1\)-\(R_2\) desde la salida a la (+)):</li></ul>
+\[v_o=\begin{cases}+V_{sat}&amp;\text{si }v_i&gt;V_{ref}\\ -V_{sat}&amp;\text{si }v_i<v_{ref}\end{cases}\] <ul=""><li><b>Schmitt inversor</b> (señal en la (−), divisor \(R_1\)-\(R_2\) desde la salida a la (+)):</li>
 \[V_{TH}=+V_{sat}\frac{R_1}{R_1+R_2},\qquad V_{TL}=-V_{sat}\frac{R_1}{R_1+R_2}\]
 <ul><li><b>Schmitt no inversor</b> (señal por \(R_1\) a la (+), realimentación por \(R_2\)):</li></ul>
 \[V_{TH}=+V_{sat}\frac{R_1}{R_2},\qquad V_{TL}=-V_{sat}\frac{R_1}{R_2}\]
@@ -166,7 +201,7 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <ul><li>Con Zéner ideales (\(V_D=0\)) quedan exactamente \(+V_{Z2}\) y \(-V_{Z1}\), y los dos niveles pueden ser <b>distintos</b>.</li>
 <li><b>Oscilador de relajación</b> (Schmitt + integrador):</li></ul>
 \[T=2RC\ln\left(1+\frac{2R_1}{R_2}\right),\qquad f=\frac{1}{T}\]
-<ul><li><b>Rectificador de precisión</b> (diodo en el lazo): \(v_o=-\dfrac{R_2}{R_1}v_i\) para un semiciclo y 0 para el otro, <b>sin</b> la caída de 0,6 V del diodo.</li></ul></div>
+<ul><li><b>Rectificador de precisión</b> (diodo en el lazo): \(v_o=-\dfrac{R_2}{R_1}v_i\) para un semiciclo y 0 para el otro, <b>sin</b> la caída de 0,6 V del diodo.</li></ul></v_{ref}\end{cases}\]></div>
 <h3 id="t4-metodo">Método paso a paso</h3>
 <ol class="steps">
 <li><b>Mira a qué entrada llega la realimentación.</b> A la (+): circuito no lineal, hay histéresis. Sin realimentación: comparador simple.</li>
@@ -189,30 +224,32 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <ol><li>Obtén la función de transferencia \(v_o=f(v_i)\).</li>
 <li>Dibuja la entrada y la salida cuando se aplica una señal triangular de 20 V de pico a pico, valor medio nulo y 100 Hz.</li></ol></div>
 <details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p><b>1) Función de transferencia.</b> Los Zéner en oposición dentro del lazo <b>limitan</b> la salida: en vez de ir a \(\pm13{,}6\) V, se queda en el valor que fije el Zéner que esté en inversa. Con \(V_{Z1}=10\) V y \(V_{Z2}=5\) V ideales (caída directa nula):</p>
-\[v_o=\begin{cases}+5\ \text{V}&\text{cuando el AO tiende a }+V_{sat}\\ -10\ \text{V}&\text{cuando tiende a }-V_{sat}\end{cases}\]
+\[v_o=\begin{cases}+5\ \text{V}&amp;\text{cuando el AO tiende a }+V_{sat}\\ -10\ \text{V}&amp;\text{cuando tiende a }-V_{sat}\end{cases}\]
 <p>El umbral lo marca la referencia: la conmutación ocurre cuando la entrada cruza \(V_{ref}=-5\) V. Con la señal en la entrada <b>no inversora</b>:</p>
-\[\boxed{v_o=\begin{cases}+5\ \text{V}&\text{si }v_i>-5\ \text{V}\\ -10\ \text{V}&\text{si }v_i<-5\ \text{V}\end{cases}}\]
+\[\boxed{v_o=\begin{cases}+5\ \text{V}&amp;\text{si }v_i&gt;-5\ \text{V}\\ -10\ \text{V}&amp;\text{si }v_i&lt;-5\ \text{V}\end{cases}}\]
 <p>Es un comparador con <b>salida asimétrica</b>: los dos Zéner distintos dan dos niveles distintos, y eso es precisamente lo que se pide comprobar.</p>
 <p><b>2) Formas de onda.</b> La triangular de 20 V pico a pico y valor medio nulo va de \(-10\) a \(+10\) V, con periodo \(T=1/100=10\) ms.</p>
 <p>El umbral está en \(-5\) V. En una triangular simétrica, el tiempo que la señal pasa <b>por debajo</b> de \(-5\) V se calcula con semejanza de triángulos: la rampa de bajada va de \(+10\) a \(-10\) V en \(T/2=5\) ms, es decir, a 4 V/ms. Para bajar de \(-5\) a \(-10\) V tarda \(5/4=1{,}25\) ms, y lo mismo para subir. Por tanto:</p>
 <div class="tw"><table><tr><th>Intervalo</th><th>Entrada</th><th>Salida</th><th>Duración</th></tr>
-<tr><td>\(v_i>-5\) V</td><td>de \(-5\) subiendo a \(+10\) y bajando a \(-5\)</td><td><b>+5 V</b></td><td>7,5 ms</td></tr>
-<tr><td>\(v_i<-5\) V</td><td>de \(-5\) bajando a \(-10\) y volviendo</td><td><b>−10 V</b></td><td>2,5 ms</td></tr></table></div>
+<tr><td>\(v_i&gt;-5\) V</td><td>de \(-5\) subiendo a \(+10\) y bajando a \(-5\)</td><td><b>+5 V</b></td><td>7,5 ms</td></tr>
+<tr><td>\(v_i&lt;-5\) V</td><td>de \(-5\) bajando a \(-10\) y volviendo</td><td><b>−10 V</b></td><td>2,5 ms</td></tr></table></div>
 <p>La salida es una <b>onda cuadrada asimétrica</b> de 100 Hz, que vale +5 V durante 7,5 ms y −10 V durante 2,5 ms de cada periodo: un ciclo de trabajo del <b>75 %</b>.</p>
 <p>Su valor medio es</p>
 \[\bar v_o=\frac{5\cdot7{,}5+(-10)\cdot2{,}5}{10}=\frac{37{,}5-25}{10}=\boxed{1{,}25\ \text{V}}\]
 <div class="box key"><p>Dos cosas que decide el corrector en este ejercicio: que los <b>niveles de salida</b> sean 5 y −10 V y no ±13,6 V (los Zéner mandan sobre la saturación) y que el <b>ciclo de trabajo</b> no sea del 50 % (porque el umbral no está centrado). Si en un examen la referencia fuese 0 V, la salida seguiría siendo asimétrica en <b>amplitud</b> pero simétrica en <b>tiempo</b>: son dos asimetrías independientes y conviene no confundirlas.</p></div></div></details></div>
 <!--amp2--><h3 id="t4-ejercicios">Ejercicios resueltos</h3><p class="muted">Intenta cada uno antes de desplegar la solución.</p><div class="prob"><div class="enun"><p class="et">Ejercicio 1 · Schmitt inversor</p><p>Schmitt inversor con \(R_1=10\) kΩ (a masa) y \(R_2=90\) kΩ (realimentación), \(V_{sat}=\pm12\) V. Halla \(V_{TH}\), \(V_{TL}\) y la histéresis.</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>\(\dfrac{R_1}{R_1+R_2}=0{,}1\). \(V_{TH}=+12\cdot0{,}1=1{,}2\) V; \(V_{TL}=-1{,}2\) V; \(V_H=2{,}4\) V. Una entrada con ruido de menos de \(\pm1{,}2\) V no hace oscilar la salida.</p></div></details></div><div class="prob"><div class="enun"><p class="et">Ejercicio 2 · Schmitt no inversor y diseño</p><p>(a) Schmitt no inversor con \(R_1=10\) kΩ y \(R_2=50\) kΩ, \(V_{sat}=\pm12\) V: umbrales. (b) Diseña \(R_2\) para una histéresis de 1 V con \(R_1=1\) kΩ.</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>(a) \(V_{TH}=12\cdot\dfrac{10}{50}=2{,}4\) V; \(V_{TL}=-2{,}4\) V.</p>
-<p>(b) \(V_H=2V_{sat}\dfrac{R_1}{R_2}=1\Rightarrow\dfrac{R_1}{R_2}=\dfrac{1}{24}\Rightarrow R_2=24\) kΩ.</p></div></details></div><div class="prob"><div class="enun"><p class="et">Ejercicio 3 · Comparador con referencia</p><p>Una senoide de 3 V de pico entra en un comparador no inversor con \(V_{ref}=1\) V y \(V_{sat}=\pm12\) V. ¿Qué fracción del periodo está la salida en alto?</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>La salida está alta mientras \(v_i>1\) V: entre \(\theta_1=\arcsin\dfrac13=19{,}5^\circ\) y \(180^\circ-\theta_1\). Duración \(=\dfrac{180-2\cdot19{,}5}{360}=39{,}2\) % del periodo (ciclo de trabajo). Con \(V_{ref}=0\) sería el 50 %.</p></div></details></div><!--/amp2--><!--vid--><div class="vids"><p class="vids-h">Vídeos para aprender y practicar</p><p class="vm" style="margin:0 0 10px">Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso. Son material externo de otros autores: úsalos para ver el método en acción y compara siempre con las fórmulas de esta guía. Pulsa sobre el vídeo para reproducirlo sin salir de la página.</p><div class="vgrid"><div class="vcard"><button class="vthumb" type="button" data-v="g_0aIyTTS58" data-t="Aprende CÓMO Funciona un Comparador con HISTÉRESIS (Schmit…" aria-label="Reproducir: Aprende CÓMO Funciona un Comparador con HISTÉRESIS (Schmit…"><img src="https://i.ytimg.com/vi/g_0aIyTTS58/hqdefault.jpg" alt="" loading="lazy"><span class="vplay"></span><span class="vdur">23:14</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=g_0aIyTTS58" target="_blank" rel="noopener">Aprende CÓMO Funciona un Comparador con HISTÉRESIS (Schmit…</a><p class="vm">Kriss Electronics · YouTube</p></div></div><div class="vcard"><button class="vthumb" type="button" data-v="2Ra9tpJ3xvA" data-t="7. Electrónica Analógica: Trigger Schmitt" aria-label="Reproducir: 7. Electrónica Analógica: Trigger Schmitt"><img src="https://i.ytimg.com/vi/2Ra9tpJ3xvA/hqdefault.jpg" alt="" loading="lazy"><span class="vplay"></span><span class="vdur">10:27</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=2Ra9tpJ3xvA" target="_blank" rel="noopener">7. Electrónica Analógica: Trigger Schmitt</a><p class="vm">Tutoriales Ingenieria · YouTube</p></div></div></div><script>if(!window.__vp){window.__vp=1;document.addEventListener('click',function(e){var b=e.target.closest('.vthumb');if(!b)return;var c=b.closest('.vcard');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?rel=0&autoplay=1';f.title=b.dataset.t;f.allow='accelerometer;autoplay;encrypted-media;picture-in-picture;fullscreen';f.allowFullscreen=true;c.replaceChild(f,b);});}</script></div><!--/vid--><h3 id="t4-auto">Autoevaluación</h3>
+<p>(b) \(V_H=2V_{sat}\dfrac{R_1}{R_2}=1\Rightarrow\dfrac{R_1}{R_2}=\dfrac{1}{24}\Rightarrow R_2=24\) kΩ.</p></div></details></div><div class="prob"><div class="enun"><p class="et">Ejercicio 3 · Comparador con referencia</p><p>Una senoide de 3 V de pico entra en un comparador no inversor con \(V_{ref}=1\) V y \(V_{sat}=\pm12\) V. ¿Qué fracción del periodo está la salida en alto?</p></div><details class="paso"><summary><span class="pn">✓</span>Ver solución paso a paso</summary><div class="inner"><p>La salida está alta mientras \(v_i&gt;1\) V: entre \(\theta_1=\arcsin\dfrac13=19{,}5^\circ\) y \(180^\circ-\theta_1\). Duración \(=\dfrac{180-2\cdot19{,}5}{360}=39{,}2\) % del periodo (ciclo de trabajo). Con \(V_{ref}=0\) sería el 50 %.</p></div></details></div><!--/amp2--><!--vid--><div class="vids"><p class="vids-h">Vídeos para aprender y practicar</p><p class="vm" style="margin:0 0 10px">Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso. Son material externo de otros autores: úsalos para ver el método en acción y compara siempre con las fórmulas de esta guía. Pulsa sobre el vídeo para reproducirlo sin salir de la página.</p><div class="vgrid"><div class="vcard"><button aria-label="Reproducir: Aprende CÓMO Funciona un Comparador con HISTÉRESIS (Schmit…" class="vthumb" data-t="Aprende CÓMO Funciona un Comparador con HISTÉRESIS (Schmit…" data-v="g_0aIyTTS58" type="button"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/g_0aIyTTS58/hqdefault.jpg"/><span class="vplay"></span><span class="vdur">23:14</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=g_0aIyTTS58" rel="noopener" target="_blank">Aprende CÓMO Funciona un Comparador con HISTÉRESIS (Schmit…</a><p class="vm">Kriss Electronics · YouTube</p></div></div><div class="vcard"><button aria-label="Reproducir: 7. Electrónica Analógica: Trigger Schmitt" class="vthumb" data-t="7. Electrónica Analógica: Trigger Schmitt" data-v="2Ra9tpJ3xvA" type="button"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/2Ra9tpJ3xvA/hqdefault.jpg"/><span class="vplay"></span><span class="vdur">10:27</span></button><div class="vtx"><a class="vt" href="https://www.youtube.com/watch?v=2Ra9tpJ3xvA" rel="noopener" target="_blank">7. Electrónica Analógica: Trigger Schmitt</a><p class="vm">Tutoriales Ingenieria · YouTube</p></div></div></div><script>if(!window.__vp){window.__vp=1;document.addEventListener('click',function(e){var b=e.target.closest('.vthumb');if(!b)return;var c=b.closest('.vcard');var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?rel=0&autoplay=1';f.title=b.dataset.t;f.allow='accelerometer;autoplay;encrypted-media;picture-in-picture;fullscreen';f.allowFullscreen=true;c.replaceChild(f,b);});}</script></div><!--/vid--><h3 id="t4-auto">Autoevaluación</h3>
 <p class="muted">Responde antes de desplegar.</p><details class="paso"><summary><span class="pn">1</span>¿Cuándo deja de valer \(v^{+}=v^{-}\)?</summary><div class="inner"><p>Cuando no hay realimentación negativa: en comparadores y en circuitos con realimentación positiva, donde la salida está saturada.</p></div></details><details class="paso"><summary><span class="pn">2</span>¿Para qué sirve la histéresis de un disparador de Schmitt?</summary><div class="inner"><p>Para evitar conmutaciones múltiples con señales ruidosas: mientras el ruido sea menor que la histéresis, la salida conmuta una sola vez.</p></div></details><details class="paso"><summary><span class="pn">3</span>¿Cuáles son los umbrales de un Schmitt no inversor?</summary><div class="inner"><p>\(V_{TH}=+V_{sat}R_1/R_2\) y \(V_{TL}=-V_{sat}R_1/R_2\); en el inversor son \(\pm V_{sat}R_1/(R_1+R_2)\).</p></div></details><details class="paso"><summary><span class="pn">4</span>¿Qué hacen dos diodos Zéner en la realimentación?</summary><div class="inner"><p><b>Limitan</b> la salida a los valores que fijan, en lugar de dejarla llegar a la saturación. Si son distintos, los dos niveles son distintos.</p></div></details><details class="paso"><summary><span class="pn">5</span>¿Qué ventaja tiene un rectificador de precisión sobre un diodo solo?</summary><div class="inner"><p>Que el diodo está <b>dentro del lazo</b>: el AO compensa su caída de 0,6 V y se pueden rectificar señales de milivoltios.</p></div></details><details class="paso"><summary><span class="pn">6</span>¿Qué determina el ciclo de trabajo de la salida de un comparador?</summary><div class="inner"><p>La posición del <b>umbral</b> respecto a la señal: con el umbral descentrado, los dos niveles duran tiempos distintos.</p></div></details>
-</section>
-<nav class="pager" aria-label="Páginas"><a href="tema-03.html"><small>← Anterior</small>T3 · Aplicaciones lineales del operacional</a><a class="nx" href="tema-05.html"><small>Siguiente →</small>T5 · El amplificador operacional real</a></nav>
+</div></div></details></section>
+<nav aria-label="Páginas" class="pager"><a href="tema-03.html"><small>← Anterior</small>T3 · Aplicaciones lineales del operacional</a><a class="nx" href="tema-05.html"><small>Siguiente →</small>T5 · El amplificador operacional real</a></nav>
 <p class="inicio" style="margin:36px 0 8px;text-align:center;font-size:13px;color:var(--muted)">Guía no oficial de Electrónica Analógica (GIEyA) · Datos tomados del curso <time datetime="2023-09">2023/24</time> (transparencias de las ocho unidades, apuntes, boletines de ejercicios resueltos, prácticas y exámenes de 2022 a 2024) · página creada en noviembre de 2026</p>
 </main>
 </div>
 <script src="app.js"></script>
 <script src="sims.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>

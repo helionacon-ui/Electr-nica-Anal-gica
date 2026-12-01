@@ -1,18 +1,16 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>T12 Amplificadores de potencia · Electrónica Analógica · Apuntes</title>
-<meta name="description" content="Electrónica Analógica (GIEyA): tema 12, Amplificadores de potencia">
-
-
+<meta content="Electrónica Analógica (GIEyA): tema 12, Amplificadores de potencia" name="description"/>
 <script>window.MathJax={loader:{load:['ui/lazy']},tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
-<link rel="stylesheet" href="style.css?v=20261201d">
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="style.css?v=20261201d" rel="stylesheet"/>
 <style>html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<script src="asig-nav.js?v=20261201d" defer></script>
-
+<script defer="" src="asig-nav.js?v=20261201d"></script>
 <style id="lectura">
 @media screen{
 :root{--body:"Caladea","Cambria",Georgia,"Times New Roman",serif}
@@ -101,47 +99,85 @@ mjx-container:not([display="true"]){padding:.2em .32em}
 mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]::-webkit-scrollbar{display:none}
 .box p,.box li,.box dd,.grid2 p,.grid2 li{text-align:left;hyphens:none;-webkit-hyphens:none}
 </style>
-
 <script>(function(){try{var d=document.documentElement,s=localStorage,p=s.getItem("apuntes-piel");if(p==="min")d.setAttribute("data-piel","min");var t=s.getItem("apuntes-tema");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);var f=s.getItem("apuntes-fondo");if(f)d.setAttribute("data-fondo",f);}catch(e){}})();</script>
-<link rel="stylesheet" href="piel.css?v=4">
-<script src="piel.js?v=4" defer></script>
-<script src="sugerencias.js?v=7" defer></script>
-
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#8a6a12">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Analógica">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link href="piel.css?v=4" rel="stylesheet"/>
+<script defer="" src="piel.js?v=4"></script>
+<script defer="" src="sugerencias.js?v=7"></script>
+<link href="manifest.webmanifest" rel="manifest"/>
+<meta content="#8a6a12" name="theme-color"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="default" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="Analógica" name="apple-mobile-web-app-title"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="lectura-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
-</head>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" id="lectura-font" rel="stylesheet"/>
+<style id="fold-css">
+.min1{border:2px solid var(--tc,var(--accent));border-radius:14px;padding:16px 20px;margin:18px 0 22px;background:color-mix(in srgb,var(--tc,var(--accent)) 7%,var(--surface))}
+.min1 .ft{margin:0 0 8px}.min1 ul{margin:0;padding-left:1.2em}.min1 li{margin:.35em 0;line-height:1.7;max-width:none}
+.min1 .go{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.min1 .go a{border:1px solid var(--tc,var(--accent));border-radius:999px;padding:7px 13px;text-decoration:none;font-weight:600;font-size:15px}
+details.fold{border:1px solid var(--line);border-radius:12px;margin:18px 0;background:var(--surface)}
+details.fold>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
+details.fold>.fold-in{padding:0 16px 14px}
+@media print{details.fold>.fold-in{display:block!important}}
+</style></head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2023-09">2023/24</time> (transparencias de las ocho unidades, apuntes, boletines de ejercicios resueltos, prácticas y exámenes de 2022 a 2024) · página creada en noviembre de 2026</p></div>
-<div class="crumb"><a href="index.html">Electrónica Analógica</a><span class="sep">›</span><span>Transistores, realimentación y potencia</span><span class="sep">›</span><span>T12 · Amplificadores de potencia</span></div><a href="#top" class="totop" id="totop" aria-label="Volver arriba">↑</a>
+<div class="crumb"><a href="index.html">Electrónica Analógica</a><span class="sep">›</span><span>Transistores, realimentación y potencia</span><span class="sep">›</span><span>T12 · Amplificadores de potencia</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
 <div class="wrap" id="top">
-<nav aria-label="Índice" class="toc"><a href="index.html" style="--tc:var(--c0)">Portada</a><div class="grp">Empezar</div><a href="index.html#cero" style="--tc:var(--c0)">Empieza aquí desde cero</a><a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a><a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a><div class="grp">El amplificador operacional</div><a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los amplificadores</a><a href="tema-02.html" style="--tc:var(--c3)">T2 El amplificador operacional ideal</a><a href="tema-03.html" style="--tc:var(--c4)">T3 Aplicaciones lineales del operacional</a><a href="tema-04.html" style="--tc:var(--c5)">T4 Aplicaciones no lineales</a><a href="tema-05.html" style="--tc:var(--c6)">T5 El amplificador operacional real</a><div class="grp">Respuesta en frecuencia</div><a href="tema-06.html" style="--tc:var(--c7)">T6 Diagramas de Bode y filtros</a><a href="tema-07.html" style="--tc:var(--c8)">T7 Cuadripolos</a><a href="tema-08.html" style="--tc:var(--c1)">T8 Respuesta en frecuencia de amplificadores con transistores</a><div class="grp">Transistores, realimentación y potencia</div><a href="tema-09.html" style="--tc:var(--c2)">T9 Modelo en pequeña señal del BJT y del FET</a><a href="tema-10.html" style="--tc:var(--c3)">T10 Realimentación</a><a href="tema-11.html" style="--tc:var(--c4)">T11 Circuitos osciladores</a><a href="tema-12.html" class="on" aria-current="page" style="--tc:var(--c5)">T12 Amplificadores de potencia</a><div class="grp">Practicar</div><a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a><a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a><a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a><a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y simulación</a><a href="formulario.html" style="--tc:var(--c8)">Formulario</a></nav>
+<nav aria-label="Índice" class="toc">
+<div class="grp">Empezar</div>
+<a href="index.html" style="--tc:var(--c0)">Portada</a>
+<a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
+<a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
+<div class="grp">El amplificador operacional</div>
+<a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los amplificadores</a>
+<a href="tema-02.html" style="--tc:var(--c3)">T2 El amplificador operacional ideal</a>
+<a href="tema-03.html" style="--tc:var(--c4)">T3 Aplicaciones lineales del operacional</a>
+<a href="tema-04.html" style="--tc:var(--c5)">T4 Aplicaciones no lineales</a>
+<a href="tema-05.html" style="--tc:var(--c6)">T5 El amplificador operacional real</a>
+<div class="grp">Respuesta en frecuencia</div>
+<a href="tema-06.html" style="--tc:var(--c7)">T6 Diagramas de Bode y filtros</a>
+<a href="tema-07.html" style="--tc:var(--c8)">T7 Cuadripolos</a>
+<a href="tema-08.html" style="--tc:var(--c1)">T8 Respuesta en frecuencia de amplificadores con transistores</a>
+<div class="grp">Transistores, realimentación y potencia</div>
+<a href="tema-09.html" style="--tc:var(--c2)">T9 Modelo en pequeña señal del BJT y del FET</a>
+<a href="tema-10.html" style="--tc:var(--c3)">T10 Realimentación</a>
+<a href="tema-11.html" style="--tc:var(--c4)">T11 Circuitos osciladores</a>
+<a aria-current="page" class="cur" href="tema-12.html" style="--tc:var(--c5)">T12 Amplificadores de potencia</a>
+<div class="grp">Ver y repasar</div>
+<a href="reels.html" style="--tc:var(--c3)">▶ Reels de 30 s</a>
+<a href="formulario.html" style="--tc:var(--c8)">Formulario</a>
+<div class="grp">Practicar</div>
+<a href="cuestiones.html" style="--tc:var(--c8)">Cuestiones de teoría respondidas</a>
+<div class="grp">Exámenes resueltos</div>
+<a href="examenes.html" style="--tc:var(--c8)">Problemas de examen resueltos</a>
+<a href="problemas.html" style="--tc:var(--c8)">Qué cae en el examen</a>
+<div class="grp">Laboratorio</div>
+<a href="laboratorio.html" style="--tc:var(--c7)">Prácticas y simulación</a>
+</nav>
 <main>
 <section class="sec tema" style="--tc:var(--c5);--tcs:var(--c5s)">
-<div class="sh"><span aria-hidden="true" class="badge">12</span><div class="shx"><p class="kick">Transistores, realimentación y potencia · Tema 12</p><h2 id="t12">Amplificadores de potencia</h2><div class="tags"><span class="tag">Transistores, realimentación y potencia</span><span class="tag">2.º parcial</span></div></div></div>
-<div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> clasificar las etapas de salida por su ángulo de conducción, calcular rendimiento y potencia disipada, entender la distorsión de cruce y dimensionar el disipador.</p>
+<div class="sh"><span aria-hidden="true" class="badge">12</span><div class="shx"><p class="kick">Transistores, realimentación y potencia · Tema 12</p><h2 id="t12">Amplificadores de potencia</h2><div class="tags"><span class="tag">Transistores, realimentación y potencia</span><span class="tag">2.º parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Por qué la clase A es tan mala y aun así se usa:</b> En clase A el transistor está polarizado en el centro de la recta de carga, así que consume I<sub>CQ</sub> constantemente , haya señal o no.</li><li><b>La distorsión de cruce, con números:</b> En clase B pura, mientras |v<sub>in</sub>|&lt;0,7 V ninguno de los dos transistores conduce: la salida se queda plana.</li><li><b>Clase A: cuentas de rendimiento:</b> Consecuencia práctica: una etapa clase A de 10 W de salida necesita disipar unos 40 W en silencio .</li><li><b>Clase B push-pull:</b> Con excursión completa (V<sub>p</sub>=V<sub>CC</sub>) sale η=π/4=78,5%.</li></ul><div class="go"><a href="reels.html#r-t12-1">▶ Reels del tema →</a></div></div>
+<details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> clasificar las etapas de salida por su ángulo de conducción, calcular rendimiento y potencia disipada, entender la distorsión de cruce y dimensionar el disipador.</p>
 <p class="lede">Una etapa de potencia no busca ganancia de tensión, sino <b>entregar corriente a una carga pequeña</b> (un altavoz de 8 Ω, un motor) con el mejor rendimiento y sin destruirse por calor.</p>
 <p class="run"><b>Clase A:</b> conduce los 360°. Lineal y limpia, pero rendimiento máximo del 25 % (50 % con acoplo por transformador) y <b>disipa el máximo en reposo</b>, sin señal.</p>
 <p class="run"><b>Clase B:</b> dos transistores, cada uno conduce 180°. Rendimiento máximo \(\pi/4=78{,}5\,\%\) y consumo nulo en reposo, pero aparece <b>distorsión de cruce</b> en el paso por cero.</p>
 <p class="run"><b>Clase AB:</b> la solución práctica. Se polarizan ligeramente los dos transistores (ángulo algo mayor de 180°) para eliminar el cruce, con un rendimiento casi de clase B. Es lo que lleva cualquier amplificador de audio.</p>
 <p class="run"><b>Clase C:</b> conduce menos de 180°, rendimiento superior al 90 %, pero solo sirve para señales sintonizadas (radiofrecuencia). <b>Clase D:</b> conmutada, con PWM y filtro de salida; rendimiento por encima del 90 %.</p>
-</div>
+</div></div></details>
 <details class="nom"><summary><span aria-hidden="true" class="nom-ic">Aa</span>Nomenclatura del tema 12 <span class="src">6 símbolos</span></summary><div class="inner">
 <div class="tw"><table><tr><th>Símbolo</th><th>Qué significa</th><th>Unidades · ejemplo</th></tr><tr><td class="sym">η</td><td>Rendimiento P_salida/P_fuente</td><td class="u">%; clase B máx. 78,5 %</td></tr><tr><td class="sym">P_D</td><td>Potencia disipada por el transistor</td><td class="u">W</td></tr><tr><td class="sym">θ_JA</td><td>Resistencia térmica unión-ambiente</td><td class="u">°C/W</td></tr><tr><td class="sym">T_J</td><td>Temperatura de la unión</td><td class="u">°C; límite típico 150 °C</td></tr><tr><td class="sym">V_CEsat</td><td>Tensión de saturación</td><td class="u">V; ~0,2 V</td></tr><tr><td class="sym">THD</td><td>Distorsión armónica total</td><td class="u">%</td></tr></table></div></div></details>
-<!--amp1--><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Por qué la clase A es tan mala y aun así se usa</p><p class="lede">En clase A el transistor está polarizado en el centro de la recta de carga, así que consume \(I_{CQ}\) <b>constantemente</b>, haya señal o no. Sin señal, toda esa potencia se convierte en calor: el peor caso de disipación es con la entrada a cero.</p>
+<!--amp1--><details class="fold"><summary>Explicación ampliada <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero" style="margin-top:14px"><p class="ft">Explicación ampliada</p><p class="ft">Por qué la clase A es tan mala y aun así se usa</p><p class="lede">En clase A el transistor está polarizado en el centro de la recta de carga, así que consume \(I_{CQ}\) <b>constantemente</b>, haya señal o no. Sin señal, toda esa potencia se convierte en calor: el peor caso de disipación es con la entrada a cero.</p>
 <p>A cambio, el transistor nunca se corta, así que no hay discontinuidades y la distorsión es mínima. Por eso sobrevive en audio de alta fidelidad de pocos vatios y en etapas previas, donde el rendimiento da igual porque la potencia es pequeña.</p>
 <p class="ft">La distorsión de cruce, con números</p><p>En clase B pura, mientras \(|v_{in}|&lt;0{,}7\) V ninguno de los dos transistores conduce: la salida se queda plana. Ese escalón se nota muchísimo en señales pequeñas, porque su peso relativo crece al bajar la amplitud: con 10 V de pico es un 7 % de la onda, pero con 1 V de pico es el 70 %.</p>
 <p>La clase AB lo resuelve con una tensión de polarización de unos 1,2 V entre las dos bases (dos diodos, o un multiplicador de \(V_{BE}\)) que mantiene ambos transistores al borde de la conducción. La corriente de reposo es pequeña, así que el rendimiento apenas baja.</p>
 <div class="box trap deepnote"><b>Cuidado.</b> Los diodos de polarización deben estar <b>térmicamente acoplados</b> a los transistores de potencia. Si no, al calentarse estos baja su \(V_{BE}\), sube la corriente de reposo, se calientan más… y se destruyen. Es la <b>embalada térmica</b>, y es la razón de que en un amplificador real los diodos vayan atornillados al mismo disipador.</div>
-</div><!--/amp1--><!--manim:ea-t12--><figure class="fig manim-fig" id="anim-ea-t12"><p class="ft">Animación · Distorsión de cruce</p><div class="manim" data-anim="ea-t12"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
-<!--deep--><h3 id="t12-profundiza">Desarrollo teórico a fondo</h3><div class="deep">
+</div></div></details><!--/amp1--><!--manim:ea-t12--><figure class="fig manim-fig" id="anim-ea-t12"><p class="ft">Animación · Distorsión de cruce</p><div class="manim" data-anim="ea-t12"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
+<!--deep--><details class="fold" id="t12-profundiza"><summary>Desarrollo teórico a fondo <small>teoría completa, opcional</small></summary><div class="fold-in"><div class="deep">
 <!--manim:ea-t12b--><figure class="fig manim-fig" id="anim-ea-t12b"><p class="ft">Animación · Rendimiento de las clases A y B</p><div class="manim" data-anim="ea-t12b"><p class="muted">Activa JavaScript para ver la animación.</p></div><figcaption>Se reproduce sola al llegar a ella. Puedes pausarla, arrastrar la barra para ir a cualquier instante y cambiar la velocidad. Si aparece «Prueba tú», mueve ese control para fijar tú el parámetro. Con «⬇ Vídeo» la descargas en formato vertical.</figcaption></figure><!--/manim-->
 <h4><span class="hn">1</span>Clase A: cuentas de rendimiento</h4>
 <p>Con acoplo directo a la carga \(R_L\), fuente \(V_{CC}\) y el punto de trabajo en el centro:</p>
@@ -165,16 +201,18 @@ mjx-container[display="true"]{scrollbar-width:none}mjx-container[display="true"]
 <div class="box trap deepnote"><b>Cuidado.</b> Si el resultado sale <b>negativo</b>, no hay disipador posible: hace falta ventilación forzada, otro encapsulado o repartir la potencia entre varios transistores.</div>
 <h4><span class="hn">5</span>Protección y casos límite</h4>
 <ul><li><b>Área de operación segura (SOA):</b> la curva del fabricante que limita simultáneamente \(I_C\), \(V_{CE}\) y \(P_D\). Con carga inductiva hay que vigilarla especialmente.</li><li><b>Limitación de corriente:</b> una resistencia de pocas décimas de ohmio en emisor y un transistor que roba base cuando la caída supera 0,6 V.</li><li><b>Resistencias de emisor:</b> además de medir la corriente, igualan el reparto si se ponen transistores en paralelo y frenan la embalada térmica.</li></ul>
-</div><!--/deep--><h3 id="t12-ejercicios">Ejercicios tipo, paso a paso</h3><details class="paso"><summary><span class="pn">1</span>Clase B con V_CC = ±15 V sobre 8 Ω: potencia máxima y rendimiento.</summary><div class="inner"><p>\(P_{o(\max)}=V_{CC}^2/2R_L=225/16=14{,}1\) W. A plena excursión \(\eta=78{,}5\,\%\), así que la fuente entrega \(14{,}1/0{,}785=17{,}9\) W y se disipan 3,8 W entre los dos transistores.</p></div></details><details class="paso"><summary><span class="pn">2</span>El mismo circuito: ¿cuál es la peor disipación y a qué nivel de señal?</summary><div class="inner"><p>\(V_p=2V_{CC}/\pi=9{,}55\) V. \(P_{D(\max)}=2V_{CC}^2/(\pi^2R_L)=450/(9{,}87\times8)=5{,}70\) W entre los dos, es decir <b>2,85 W cada uno</b>. Es más que a plena potencia: este es el número para el disipador.</p></div></details><details class="paso"><summary><span class="pn">3</span>Disipador para ese transistor: θ_JC = 1,5 °C/W, θ_CS = 0,5 °C/W, T_A = 40 °C, T_J máx. de diseño 125 °C.</summary><div class="inner"><p>\(\theta_{SA}\le(125-40)/2{,}85-1{,}5-0{,}5=29{,}8-2=27{,}8\) °C/W. Vale un disipador pequeño de aletas. Si quisiéramos el doble de potencia, el requisito bajaría a unos 12 °C/W y el disipador sería mucho mayor.</p></div></details><details class="paso"><summary><span class="pn">4</span>Clase A de 2 W sobre 8 Ω con acoplo directo: ¿qué fuente y qué disipación en reposo?</summary><div class="inner"><p>\(P_{o}=V_{CC}^2/8R_L\Rightarrow V_{CC}=\sqrt{8\times8\times2}=11{,}3\) V. \(I_{CQ}=V_{CC}/2R_L=0{,}71\) A; la fuente entrega \(11{,}3\times0{,}71=8{,}0\) W constantemente. En silencio se disipan los 8 W íntegros: cuatro veces la potencia útil.</p></div></details>
+</div><!--/deep--></div></details><h3 id="t12-ejercicios">Ejercicios tipo, paso a paso</h3><details class="paso"><summary><span class="pn">1</span>Clase B con V_CC = ±15 V sobre 8 Ω: potencia máxima y rendimiento.</summary><div class="inner"><p>\(P_{o(\max)}=V_{CC}^2/2R_L=225/16=14{,}1\) W. A plena excursión \(\eta=78{,}5\,\%\), así que la fuente entrega \(14{,}1/0{,}785=17{,}9\) W y se disipan 3,8 W entre los dos transistores.</p></div></details><details class="paso"><summary><span class="pn">2</span>El mismo circuito: ¿cuál es la peor disipación y a qué nivel de señal?</summary><div class="inner"><p>\(V_p=2V_{CC}/\pi=9{,}55\) V. \(P_{D(\max)}=2V_{CC}^2/(\pi^2R_L)=450/(9{,}87\times8)=5{,}70\) W entre los dos, es decir <b>2,85 W cada uno</b>. Es más que a plena potencia: este es el número para el disipador.</p></div></details><details class="paso"><summary><span class="pn">3</span>Disipador para ese transistor: θ_JC = 1,5 °C/W, θ_CS = 0,5 °C/W, T_A = 40 °C, T_J máx. de diseño 125 °C.</summary><div class="inner"><p>\(\theta_{SA}\le(125-40)/2{,}85-1{,}5-0{,}5=29{,}8-2=27{,}8\) °C/W. Vale un disipador pequeño de aletas. Si quisiéramos el doble de potencia, el requisito bajaría a unos 12 °C/W y el disipador sería mucho mayor.</p></div></details><details class="paso"><summary><span class="pn">4</span>Clase A de 2 W sobre 8 Ω con acoplo directo: ¿qué fuente y qué disipación en reposo?</summary><div class="inner"><p>\(P_{o}=V_{CC}^2/8R_L\Rightarrow V_{CC}=\sqrt{8\times8\times2}=11{,}3\) V. \(I_{CQ}=V_{CC}/2R_L=0{,}71\) A; la fuente entrega \(11{,}3\times0{,}71=8{,}0\) W constantemente. En silencio se disipan los 8 W íntegros: cuatro veces la potencia útil.</p></div></details>
 <h3 id="t12-trucos">Trucos de examen y errores típicos</h3><div class="deep"><div class="box key deepnote"><b>Truco.</b> Clase A → 25 %, clase B → 78,5 %, clase AB → 60-70 %, clase D → más del 90 %. Cuatro números que resuelven cualquier pregunta de test del tema.</div><div class="box key deepnote"><b>Truco.</b> El disipador se calcula con la <b>peor</b> disipación, que en clase B <b>no</b> es a plena potencia sino en \(V_p=2V_{CC}/\pi\). Ahí \(P_D\approx0{,}4\,P_{o\max}\) entre los dos transistores.</div><div class="box key deepnote"><b>Truco.</b> Clase A: la disipación máxima es <b>en reposo</b>, sin señal. Clase B: en reposo no disipa nada. Si recuerdas esto, aciertas la mitad de las preguntas de teoría.</div><div class="box key deepnote"><b>Truco.</b> Resistencia térmica: se suman como resistencias en serie y la única que eliges es \(\theta_{SA}\). Despeja \(\theta_{SA}\le(T_J-T_A)/P_D-\theta_{JC}-\theta_{CS}\).</div><div class="box key deepnote"><b>Truco.</b> Si \(\theta_{SA}\) sale negativa, no hay disipador que valga: ventilación forzada o repartir entre varios transistores. Decirlo puntúa.</div><div class="box trap deepnote"><b>Error típico.</b> Dimensionar el disipador con la potencia de salida en vez de con la disipada. Son cosas distintas: una va a la carga y la otra se convierte en calor.</div><div class="box trap deepnote"><b>Error típico.</b> Olvidar que los diodos de polarización de la clase AB deben ir <b>pegados al disipador</b>. Sin acoplamiento térmico hay embalada y el amplificador se destruye.</div></div>
 </section>
-<nav class="pager" aria-label="Páginas"><a href="tema-11.html"><small>← Anterior</small>T11 · Circuitos osciladores</a><a class="nx" href="cuestiones.html"><small>Siguiente →</small>Cuestiones de teoría</a></nav>
+<nav aria-label="Páginas" class="pager"><a href="tema-11.html"><small>← Anterior</small>T11 · Circuitos osciladores</a><a class="nx" href="cuestiones.html"><small>Siguiente →</small>Cuestiones de teoría</a></nav>
 <p class="inicio" style="margin:36px 0 8px;text-align:center;font-size:13px;color:var(--muted)">Guía no oficial de Electrónica Analógica (GIEyA) · Datos tomados en el curso <time datetime="2021-09">2021/22</time> (apuntes y exámenes) · página creada en noviembre de 2026</p>
 </main>
 </div>
 <script src="app.js"></script>
 <script src="sims.js"></script>
-<script src="anim-manim.js?v=31215" defer></script>
-<script src="anim-temas.js?v=31215" defer></script>
-</body>
+<script defer="" src="anim-manim.js?v=31215"></script>
+<script defer="" src="anim-temas.js?v=31215"></script>
+<script id="fold-js">(function(){function op(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(!el)return;var d=el.closest?el.closest('details'):null;while(d){d.open=true;d=d.parentElement&&d.parentElement.closest?d.parentElement.closest('details'):null;}if(el.tagName==='DETAILS')el.open=true;}
+addEventListener('hashchange',op);if(document.readyState!=='loading')op();else addEventListener('DOMContentLoaded',op);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)setTimeout(op,0);});})();</script></body>
 </html>
