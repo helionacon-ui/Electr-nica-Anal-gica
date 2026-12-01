@@ -56,16 +56,22 @@ window.REELS = [
 "say": "Vamos con qué hace un amplificador y por qué usamos decibelios. Un amplificador toma una señal pequeña y entrega una copia más grande, usando energía de la alimentación. La ganancia es el cociente salida/entrada: de tensión A_{v}=v_{o}/v_{i}, de corriente A_{i} y de potencia A_{p}=A_{v}A_{i}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué hace un amplificador y por…",
 "items": [
-"Un amplificador toma una señal pequeña y entrega una copia más grande, usando energía de la…",
-"La ganancia es el cociente salida/entrada: de tensión A_{v}=v_{o}/v_{i}, de corriente A_{i} y…",
-"Como las ganancias pueden valer desde 0,01 hasta 1 000 000, se usan decibelios , que…"
+"Un amplificador toma una señal pequeña y entrega una copia más grande, usando…",
+"La ganancia es el cociente salida/entrada: de tensión A_{v}=v_{o}/v_{i}, de…",
+"Como las ganancias pueden valer desde 0,01 hasta 1 000 000, se usan decibelios…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un amplificador toma una señal pequeña y entrega una copia más grande, usando energía de la alimentación. La segunda: la ganancia es el cociente salida/entrada: de tensión A_{v}=v_{o}/v_{i}, de corriente A_{i} y de potencia A_{p}=A_{v}A_{i}. Y la tercera: como las ganancias pueden valer desde 0,01 hasta 1 000 000, se usan decibelios, que convierten productos en sumas: en tensión 20log_{10}|A_{v}|, en potencia 10log_{10}A_{p}."
+"say": "La primera idea es esta: un amplificador toma una señal pequeña y entrega una copia más grande, usando energía de la alimentación. La segunda: la ganancia es el cociente salida/entrada: de tensión A_{v}=v_{o}/v_{i}, de corriente A_{i} y de potencia A_{p}=A_{v}A_{i}. Y la tercera: como las ganancias pueden valer desde 0,01 hasta 1 000 000, se usan decibelios, que convierten productos en sumas: en tensión 20log_{10}|A_{v}|, en potencia 10log_{10}A_{p}.",
+"_head": "En pocas ideas",
+"_items": [
+"Un amplificador toma una señal pequeña y entrega una copia más grande, usando energía de la…",
+"La ganancia es el cociente salida/entrada: de tensión A_{v}=v_{o}/v_{i}, de corriente A_{i} y…",
+"Como las ganancias pueden valer desde 0,01 hasta 1 000 000, se usan decibelios , que…"
+]
 },
 {
 "t": "end",
@@ -95,16 +101,22 @@ window.REELS = [
 "say": "Vamos con efecto de carga: por qué la ganancia «real» es menor. Un amplificador no es una caja ideal. A la entrada presenta una impedancia Z_{i} que forma un divisor con la resistencia de la fuente R_{s}: llega v_{i}=v_{s}Z_{i}/(R_{s}+Z_{i})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Efecto de carga: por qué la…",
 "items": [
 "Un amplificador no es una caja ideal.",
-"A la entrada presenta una impedancia Z_{i} que forma un divisor con la resistencia de la…",
-"A la salida se comporta como una fuente A_{v0}v_{i} con impedancia Z_{o}, y la carga Z_{L}…"
+"A la entrada presenta una impedancia Z_{i} que forma un divisor con la…",
+"A la salida se comporta como una fuente A_{v0}v_{i} con impedancia Z_{o}, y la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un amplificador no es una caja ideal. La segunda: A la entrada presenta una impedancia Z_{i} que forma un divisor con la resistencia de la fuente R_{s}: llega v_{i}=v_{s}Z_{i}/(R_{s}+Z_{i}). Y la tercera: A la salida se comporta como una fuente A_{v0}v_{i} con impedancia Z_{o}, y la carga Z_{L} forma otro divisor: v_{o}=A_{v0}v_{i}Z_{L}/(Z_{o}+Z_{L})."
+"say": "La primera idea es esta: un amplificador no es una caja ideal. La segunda: A la entrada presenta una impedancia Z_{i} que forma un divisor con la resistencia de la fuente R_{s}: llega v_{i}=v_{s}Z_{i}/(R_{s}+Z_{i}). Y la tercera: A la salida se comporta como una fuente A_{v0}v_{i} con impedancia Z_{o}, y la carga Z_{L} forma otro divisor: v_{o}=A_{v0}v_{i}Z_{L}/(Z_{o}+Z_{L}).",
+"_head": "En pocas ideas",
+"_items": [
+"Un amplificador no es una caja ideal.",
+"A la entrada presenta una impedancia Z_{i} que forma un divisor con la resistencia de la…",
+"A la salida se comporta como una fuente A_{v0}v_{i} con impedancia Z_{o}, y la carga Z_{L}…"
+]
 },
 {
 "t": "end",
@@ -193,16 +205,22 @@ window.REELS = [
 "say": "Vamos con etapas en cascada. La ganancia total de varias etapas en cascada es el producto de las ganancias. Cada etapa debe tener impedancias compatibles con la siguiente, para no perder señal por carga."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Etapas en cascada",
 "items": [
 "La ganancia total de varias etapas en cascada es el producto de las ganancias.",
 "En dB se suman.",
-"Cada etapa debe tener impedancias compatibles con la siguiente, para no perder señal por carga."
+"Cada etapa debe tener impedancias compatibles con la siguiente, para no perder…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la ganancia total de varias etapas en cascada es el producto de las ganancias. La segunda: en dB se suman. Y la tercera: cada etapa debe tener impedancias compatibles con la siguiente, para no perder señal por carga."
+"say": "La primera idea es esta: la ganancia total de varias etapas en cascada es el producto de las ganancias. La segunda: en dB se suman. Y la tercera: cada etapa debe tener impedancias compatibles con la siguiente, para no perder señal por carga.",
+"_head": "En pocas ideas",
+"_items": [
+"La ganancia total de varias etapas en cascada es el producto de las ganancias.",
+"En dB se suman.",
+"Cada etapa debe tener impedancias compatibles con la siguiente, para no perder señal por carga."
+]
 },
 {
 "t": "end",
@@ -230,6 +248,14 @@ window.REELS = [
 "d": 6,
 "cap": "Efecto de carga (etapa con Z_{o} cargada con Z_{L}): Divisor de entrada (fuente con resistencia R_{s}): Ganancia total de la cadena fuente →…",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Introducción a los amplificadores. Ganancias: A_{v}=(v_{o})/(v_{i}) · A_{i}=(i_{o})/(i_{i}) · A_{p}=(P_{o})/(P_{i})=A_{v}A_{i} Decibelios: Veces 0,5 0,707 1 2 10 100 1000 dB −6 −3 0 +6 +20 +40 +60 Cascada: A_{total}=A_{1}A_{2}A_{3} en veces, A_{total}[dB]=A_{1}+A_{2}+A_{3} en dB. Efecto de carga (etapa con Z_{o} cargada con Z_{L}): Divisor de entrada (fuente con resistencia R_{s}): Ganancia total de la cadena fuente → amplificador → carga: Máxima transferencia de potencia: Z_{L}=Z_{o}^{*} (adaptación); entonces sólo llega la mitad de la tensión."
+},
+{
+"t": "img",
+"src": "reels-img/t1-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -379,16 +405,22 @@ window.REELS = [
 "say": "Vamos con el amplificador operacional ideal en tres frases. Un amplificador operacional es un amplificador diferencial de ganancia enorme: v_{o}=A_{OL}(v^{+}-v^{-}). Si A_{OL}→∞, cualquier diferencia mínima satura la salida; por eso, para trabajar en la zona lineal, siempre se le pone realimentación negativa (un camino desde la salida a la entrada inversora)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El amplificador operacional…",
 "items": [
 "Un amplificador operacional es un amplificador diferencial de ganancia enorme…",
-"Si A_{OL}→∞, cualquier diferencia mínima satura la salida; por eso, para trabajar en la zona…",
-"Con ella, el circuito se auto-ajusta hasta que la diferencia entre las entradas es casi nula."
+"Si A_{OL}→∞, cualquier diferencia mínima satura la salida; por eso, para…",
+"Con ella, el circuito se auto-ajusta hasta que la diferencia entre las entradas…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un amplificador operacional es un amplificador diferencial de ganancia enorme: v_{o}=A_{OL}(v^{+}-v^{-}). La segunda: si A_{OL}→∞, cualquier diferencia mínima satura la salida; por eso, para trabajar en la zona lineal, siempre se le pone realimentación negativa (un camino desde la salida a la entrada inversora). Y la tercera: con ella, el circuito se auto-ajusta hasta que la diferencia entre las entradas es casi nula."
+"say": "La primera idea es esta: un amplificador operacional es un amplificador diferencial de ganancia enorme: v_{o}=A_{OL}(v^{+}-v^{-}). La segunda: si A_{OL}→∞, cualquier diferencia mínima satura la salida; por eso, para trabajar en la zona lineal, siempre se le pone realimentación negativa (un camino desde la salida a la entrada inversora). Y la tercera: con ella, el circuito se auto-ajusta hasta que la diferencia entre las entradas es casi nula.",
+"_head": "En pocas ideas",
+"_items": [
+"Un amplificador operacional es un amplificador diferencial de ganancia enorme…",
+"Si A_{OL}→∞, cualquier diferencia mínima satura la salida; por eso, para trabajar en la zona…",
+"Con ella, el circuito se auto-ajusta hasta que la diferencia entre las entradas es casi nula."
+]
 },
 {
 "t": "end",
@@ -418,16 +450,22 @@ window.REELS = [
 "say": "Vamos con cómo resolver cualquier circuito con las reglas de oro. Receta: (1) comprueba que hay realimentación negativa (de la salida a la entrada -); (2) escribe la tensión en la entrada + (suele ser 0 o la señal); (3) iguala la entrada - a esa tensión; (4) escribe la corriente por cada resistencia conectada a la entrada - y aplica Kirchhoff: la suma de corrientes que entran en el nodo - es cero, porque no entra corriente en el operacional; (5) despeja v_{o} y comprueba que no supera ± V_{sat} (si lo hace, la salida se queda en la saturación y el resultado de la fórmula no vale). Con realimentación negativa, A_{CL}=(A_{OL})/(1+β A_{OL})→1/β: el circuito sólo depende de las resistencias, no del operacional."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo resolver cualquier…",
 "items": [
-"Receta: (1) comprueba que hay realimentación negativa (de la salida a la entrada -); (2)…",
-"Con realimentación negativa, A_{CL}=(A_{OL})/(1+β A_{OL})→1/β: el circuito sólo depende de las…",
-"La cantidad de realimentación 1+β A_{OL} además reduce la distorsión y aumenta el ancho de…"
+"Receta: (1) comprueba que hay realimentación negativa (de la salida a la…",
+"Con realimentación negativa, A_{CL}=(A_{OL})/(1+β A_{OL})→1/β: el circuito sólo…",
+"La cantidad de realimentación 1+β A_{OL} además reduce la distorsión y aumenta…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: receta: (1) comprueba que hay realimentación negativa (de la salida a la entrada -); (2) escribe la tensión en la entrada + (suele ser 0 o la señal); (3) iguala la entrada - a esa tensión; (4) escribe la corriente por cada resistencia conectada a la entrada - y aplica Kirchhoff: la suma de corrientes que entran en el nodo - es cero, porque no entra corriente en el operacional; (5) despeja v_{o} y comprueba que no supera ± V_{sat} (si lo hace, la salida se queda en la saturación y el resultado de la fórmula no vale). La segunda: con realimentación negativa, A_{CL}=(A_{OL})/(1+β A_{OL})→1/β: el circuito sólo depende de las resistencias, no del operacional. Y la tercera: la cantidad de realimentación 1+β A_{OL} además reduce la distorsión y aumenta el ancho de banda."
+"say": "La primera idea es esta: receta: (1) comprueba que hay realimentación negativa (de la salida a la entrada -); (2) escribe la tensión en la entrada + (suele ser 0 o la señal); (3) iguala la entrada - a esa tensión; (4) escribe la corriente por cada resistencia conectada a la entrada - y aplica Kirchhoff: la suma de corrientes que entran en el nodo - es cero, porque no entra corriente en el operacional; (5) despeja v_{o} y comprueba que no supera ± V_{sat} (si lo hace, la salida se queda en la saturación y el resultado de la fórmula no vale). La segunda: con realimentación negativa, A_{CL}=(A_{OL})/(1+β A_{OL})→1/β: el circuito sólo depende de las resistencias, no del operacional. Y la tercera: la cantidad de realimentación 1+β A_{OL} además reduce la distorsión y aumenta el ancho de banda.",
+"_head": "En pocas ideas",
+"_items": [
+"Receta: (1) comprueba que hay realimentación negativa (de la salida a la entrada -); (2)…",
+"Con realimentación negativa, A_{CL}=(A_{OL})/(1+β A_{OL})→1/β: el circuito sólo depende de las…",
+"La cantidad de realimentación 1+β A_{OL} además reduce la distorsión y aumenta el ancho de…"
+]
 },
 {
 "t": "end",
@@ -542,6 +580,14 @@ window.REELS = [
 "say": "Vamos con fórmulas y conceptos que hay que saber · El amplificador operacional ideal. Ecuación básica: v_{o}=A_{OL}(v^{+}-v^{-}), con A_{OL}→∞ en el ideal. Reglas de oro (sólo con realimentación negativa): Modos de señal: Saturación: la salida nunca supera la alimentación: V_{sat^{-}}≤ v_{o}≤ V_{sat^{+}}, típicamente 1 o 2 V por dentro de ± V_{CC}."
 },
 {
+"t": "img",
+"src": "reels-img/t2-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -649,6 +695,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de aplicaciones lineales del operacional. Objetivo: reconocer y calcular las configuraciones lineales clásicas: inversor, no inversor, seguidor, sumador, restador, integrador, derivador e instrumentación."
 },
 {
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -689,15 +743,20 @@ window.REELS = [
 "say": "Vamos con un catálogo de circuitos con operacional. Con unas pocas resistencias y condensadores el mismo operacional hace funciones distintas: inversor -R_{2}/R_{1}; no inversor 1+R_{2}/R_{1} (nunca menor que 1, y con impedancia de entrada altísima); seguidor (ganancia 1, sirve para adaptar impedancias ); sumador inversor v_{o}=-R_{f}Σ v_{k}/R_{k} (cada entrada «ve» solo su resistencia); restador, que amplifica la diferencia; integrador v_{o}=-1/RC∫ v_{i}dt y derivador v_{o}=-RCdv_{i}/dt. Todas se deducen aplicando las reglas de oro a un nodo: la corriente que llega por las resistencias de entrada es la que sale por el elemento de realimentación."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Un catálogo de circuitos con…",
 "items": [
-"Con unas pocas resistencias y condensadores el mismo operacional hace funciones distintas…",
-"Todas se deducen aplicando las reglas de oro a un nodo: la corriente que llega por las…"
+"Con unas pocas resistencias y condensadores el mismo operacional hace funciones…",
+"Todas se deducen aplicando las reglas de oro a un nodo: la corriente que llega…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con unas pocas resistencias y condensadores el mismo operacional hace funciones distintas: inversor -R_{2}/R_{1}; no inversor 1+R_{2}/R_{1} (nunca menor que 1, y con impedancia de entrada altísima); seguidor (ganancia 1, sirve para adaptar impedancias ); sumador inversor v_{o}=-R_{f}Σ v_{k}/R_{k} (cada entrada «ve» solo su resistencia); restador, que amplifica la diferencia; integrador v_{o}=-1/RC∫ v_{i}dt y derivador v_{o}=-RCdv_{i}/dt. La segunda: todas se deducen aplicando las reglas de oro a un nodo: la corriente que llega por las resistencias de entrada es la que sale por el elemento de realimentación."
+"say": "La primera idea es esta: con unas pocas resistencias y condensadores el mismo operacional hace funciones distintas: inversor -R_{2}/R_{1}; no inversor 1+R_{2}/R_{1} (nunca menor que 1, y con impedancia de entrada altísima); seguidor (ganancia 1, sirve para adaptar impedancias ); sumador inversor v_{o}=-R_{f}Σ v_{k}/R_{k} (cada entrada «ve» solo su resistencia); restador, que amplifica la diferencia; integrador v_{o}=-1/RC∫ v_{i}dt y derivador v_{o}=-RCdv_{i}/dt. La segunda: todas se deducen aplicando las reglas de oro a un nodo: la corriente que llega por las resistencias de entrada es la que sale por el elemento de realimentación.",
+"_head": "En pocas ideas",
+"_items": [
+"Con unas pocas resistencias y condensadores el mismo operacional hace funciones distintas…",
+"Todas se deducen aplicando las reglas de oro a un nodo: la corriente que llega por las…"
+]
 },
 {
 "t": "end",
@@ -726,16 +785,22 @@ window.REELS = [
 "say": "Vamos con integrador, derivador e instrumentación. En el integrador, un escalón de entrada V produce una rampa: v_{o}=-V/RCt; si la rampa llega a la saturación, se queda ahí (hay que descargar C con una resistencia en paralelo para evitarlo en la práctica). El derivador ideal amplifica el ruido de alta frecuencia: en la práctica lleva una resistencia en serie con C."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Integrador, derivador e…",
 "items": [
-"En el integrador , un escalón de entrada V produce una rampa: v_{o}=-V/RCt; si la rampa llega…",
-"El derivador ideal amplifica el ruido de alta frecuencia: en la práctica lleva una resistencia…",
-"El amplificador de instrumentación (tres operacionales) tiene Z_{i} enorme y una ganancia…"
+"En el integrador , un escalón de entrada V produce una rampa: v_{o}=-V/RCt; si…",
+"El derivador ideal amplifica el ruido de alta frecuencia: en la práctica lleva…",
+"El amplificador de instrumentación (tres operacionales) tiene Z_{i} enorme y…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en el integrador, un escalón de entrada V produce una rampa: v_{o}=-V/RCt; si la rampa llega a la saturación, se queda ahí (hay que descargar C con una resistencia en paralelo para evitarlo en la práctica). La segunda: el derivador ideal amplifica el ruido de alta frecuencia: en la práctica lleva una resistencia en serie con C. Y la tercera: el amplificador de instrumentación (tres operacionales) tiene Z_{i} enorme y una ganancia diferencial ajustable con una sola resistencia R_{1}: v_{o}=(1+(2R_{2})/(R_{1}))(R_{4})/(R_{3})(v_{2}-v_{1}); rechaza muy bien el modo común, por eso es el estándar para medir señales de sensores (puentes, termopares)."
+"say": "La primera idea es esta: en el integrador, un escalón de entrada V produce una rampa: v_{o}=-V/RCt; si la rampa llega a la saturación, se queda ahí (hay que descargar C con una resistencia en paralelo para evitarlo en la práctica). La segunda: el derivador ideal amplifica el ruido de alta frecuencia: en la práctica lleva una resistencia en serie con C. Y la tercera: el amplificador de instrumentación (tres operacionales) tiene Z_{i} enorme y una ganancia diferencial ajustable con una sola resistencia R_{1}: v_{o}=(1+(2R_{2})/(R_{1}))(R_{4})/(R_{3})(v_{2}-v_{1}); rechaza muy bien el modo común, por eso es el estándar para medir señales de sensores (puentes, termopares).",
+"_head": "En pocas ideas",
+"_items": [
+"En el integrador , un escalón de entrada V produce una rampa: v_{o}=-V/RCt; si la rampa llega…",
+"El derivador ideal amplifica el ruido de alta frecuencia: en la práctica lleva una resistencia…",
+"El amplificador de instrumentación (tres operacionales) tiene Z_{i} enorme y una ganancia…"
+]
 },
 {
 "t": "end",
@@ -824,15 +889,20 @@ window.REELS = [
 "say": "Vamos con condiciones de estabilidad. Una realimentación negativa puede volverse inestable si la fase del lazo llega a -180^{°} con ganancia mayor que 1. El margen de fase, que debe ser de unos 45° o más, da seguridad."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Condiciones de estabilidad",
 "items": [
-"Una realimentación negativa puede volverse inestable si la fase del lazo llega a -180^{°} con…",
+"Una realimentación negativa puede volverse inestable si la fase del lazo llega…",
 "El margen de fase, que debe ser de unos 45° o más, da seguridad."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una realimentación negativa puede volverse inestable si la fase del lazo llega a -180^{°} con ganancia mayor que 1. La segunda: el margen de fase, que debe ser de unos 45° o más, da seguridad."
+"say": "La primera idea es esta: una realimentación negativa puede volverse inestable si la fase del lazo llega a -180^{°} con ganancia mayor que 1. La segunda: el margen de fase, que debe ser de unos 45° o más, da seguridad.",
+"_head": "En pocas ideas",
+"_items": [
+"Una realimentación negativa puede volverse inestable si la fase del lazo llega a -180^{°} con…",
+"El margen de fase, que debe ser de unos 45° o más, da seguridad."
+]
 },
 {
 "t": "text",
@@ -1004,16 +1074,30 @@ window.REELS = [
 "say": "Vamos con comparador: el operacional sin realimentación negativa. Sin realimentación negativa (o con la señal comparada directamente), el operacional satura : si v^{+}>v^{-} la salida va a +V_{sat} y si no, a -V_{sat}. Es un comparador : una decisión de 1 bit."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Comparador: el operacional sin…",
 "items": [
-"Sin realimentación negativa (o con la señal comparada directamente), el operacional satura …",
+"Sin realimentación negativa (o con la señal comparada directamente), el…",
 "Es un comparador : una decisión de 1 bit.",
 "Con una referencia V_{ref}, la salida cambia cuando la señal cruza ese valor."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: sin realimentación negativa (o con la señal comparada directamente), el operacional satura : si v^{+}>v^{-} la salida va a +V_{sat} y si no, a -V_{sat}. La segunda: es un comparador : una decisión de 1 bit. Y la tercera: con una referencia V_{ref}, la salida cambia cuando la señal cruza ese valor."
+"say": "La primera idea es esta: sin realimentación negativa (o con la señal comparada directamente), el operacional satura : si v^{+}>v^{-} la salida va a +V_{sat} y si no, a -V_{sat}. La segunda: es un comparador : una decisión de 1 bit. Y la tercera: con una referencia V_{ref}, la salida cambia cuando la señal cruza ese valor.",
+"_head": "En pocas ideas",
+"_items": [
+"Sin realimentación negativa (o con la señal comparada directamente), el operacional satura …",
+"Es un comparador : una decisión de 1 bit.",
+"Con una referencia V_{ref}, la salida cambia cuando la señal cruza ese valor."
+]
 },
 {
 "t": "end",
@@ -1043,16 +1127,22 @@ window.REELS = [
 "say": "Vamos con umbrales del Schmitt paso a paso. Para obtener los umbrales: (1) supón la salida en +V_{sat} y calcula la tensión en la entrada +: es el umbral superior V_{TH} (la salida cambiará cuando la señal lo cruce); (2) repite con -V_{sat}: umbral inferior V_{TL}. En el Schmitt inversor (señal en la entrada -): V_{TH}=V_{sat}(R_{1})/(R_{1}+R_{2}), V_{TL}=-V_{TH}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Umbrales del Schmitt paso a paso",
 "items": [
-"Para obtener los umbrales: (1) supón la salida en +V_{sat} y calcula la tensión en la entrada…",
-"En el Schmitt inversor (señal en la entrada -): V_{TH}=V_{sat}(R_{1})/(R_{1}+R_{2})…",
+"Para obtener los umbrales: (1) supón la salida en +V_{sat} y calcula la tensión…",
+"En el Schmitt inversor (señal en la entrada -)…",
 "En el no inversor : V_{TH}=V_{sat}(R_{1})/(R_{2})."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para obtener los umbrales: (1) supón la salida en +V_{sat} y calcula la tensión en la entrada +: es el umbral superior V_{TH} (la salida cambiará cuando la señal lo cruce); (2) repite con -V_{sat}: umbral inferior V_{TL}. La segunda: en el Schmitt inversor (señal en la entrada -): V_{TH}=V_{sat}(R_{1})/(R_{1}+R_{2}), V_{TL}=-V_{TH}. Y la tercera: en el no inversor : V_{TH}=V_{sat}(R_{1})/(R_{2})."
+"say": "La primera idea es esta: para obtener los umbrales: (1) supón la salida en +V_{sat} y calcula la tensión en la entrada +: es el umbral superior V_{TH} (la salida cambiará cuando la señal lo cruce); (2) repite con -V_{sat}: umbral inferior V_{TL}. La segunda: en el Schmitt inversor (señal en la entrada -): V_{TH}=V_{sat}(R_{1})/(R_{1}+R_{2}), V_{TL}=-V_{TH}. Y la tercera: en el no inversor : V_{TH}=V_{sat}(R_{1})/(R_{2}).",
+"_head": "En pocas ideas",
+"_items": [
+"Para obtener los umbrales: (1) supón la salida en +V_{sat} y calcula la tensión en la entrada…",
+"En el Schmitt inversor (señal en la entrada -): V_{TH}=V_{sat}(R_{1})/(R_{1}+R_{2})…",
+"En el no inversor : V_{TH}=V_{sat}(R_{1})/(R_{2})."
+]
 },
 {
 "t": "end",
@@ -1203,16 +1293,22 @@ window.REELS = [
 "say": "Vamos con el operacional real: lo que el ideal no te cuenta. Un operacional real se desvía del ideal en cuatro cosas. Ganancia finita y ancho de banda : A_{OL} cae con la frecuencia, de modo que el producto ganancia × ancho de banda es constante: BW=GBW/A_{CL}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El operacional real: lo que el…",
 "items": [
 "Un operacional real se desvía del ideal en cuatro cosas.",
-"Ganancia finita y ancho de banda : A_{OL} cae con la frecuencia, de modo que el producto…",
+"Ganancia finita y ancho de banda : A_{OL} cae con la frecuencia, de modo que el…",
 "Cuanta más ganancia pidas, menos ancho de banda tienes."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un operacional real se desvía del ideal en cuatro cosas. La segunda: ganancia finita y ancho de banda : A_{OL} cae con la frecuencia, de modo que el producto ganancia × ancho de banda es constante: BW=GBW/A_{CL}. Y la tercera: cuanta más ganancia pidas, menos ancho de banda tienes."
+"say": "La primera idea es esta: un operacional real se desvía del ideal en cuatro cosas. La segunda: ganancia finita y ancho de banda : A_{OL} cae con la frecuencia, de modo que el producto ganancia × ancho de banda es constante: BW=GBW/A_{CL}. Y la tercera: cuanta más ganancia pidas, menos ancho de banda tienes.",
+"_head": "En pocas ideas",
+"_items": [
+"Un operacional real se desvía del ideal en cuatro cosas.",
+"Ganancia finita y ancho de banda : A_{OL} cae con la frecuencia, de modo que el producto…",
+"Cuanta más ganancia pidas, menos ancho de banda tienes."
+]
 },
 {
 "t": "end",
@@ -1242,16 +1338,22 @@ window.REELS = [
 "say": "Vamos con cómo saber cuál es el límite de tu circuito. Para decidir si un operacional vale para una aplicación, comprueba en orden : (1) ¿alcanza la ganancia a esa frecuencia? f_{max}=GBW/A_{CL}. (2) ¿llega a esa amplitud y frecuencia sin limitar por slew rate? f_{max}=SR/(2π V_{p})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo saber cuál es el límite de…",
 "items": [
-"Para decidir si un operacional vale para una aplicación, comprueba en orden : (1) ¿alcanza la…",
-"(2) ¿llega a esa amplitud y frecuencia sin limitar por slew rate? f_{max}=SR/(2π V_{p}).",
+"Para decidir si un operacional vale para una aplicación, comprueba en orden …",
+"(2) ¿llega a esa amplitud y frecuencia sin limitar por slew rate?…",
 "(3) ¿el offset (con la ganancia de continua) cabe en el error permitido?"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para decidir si un operacional vale para una aplicación, comprueba en orden : (1) ¿alcanza la ganancia a esa frecuencia? f_{max}=GBW/A_{CL}. La segunda: (2) ¿llega a esa amplitud y frecuencia sin limitar por slew rate? f_{max}=SR/(2π V_{p}). Y la tercera: (3) ¿el offset (con la ganancia de continua) cabe en el error permitido?"
+"say": "La primera idea es esta: para decidir si un operacional vale para una aplicación, comprueba en orden : (1) ¿alcanza la ganancia a esa frecuencia? f_{max}=GBW/A_{CL}. La segunda: (2) ¿llega a esa amplitud y frecuencia sin limitar por slew rate? f_{max}=SR/(2π V_{p}). Y la tercera: (3) ¿el offset (con la ganancia de continua) cabe en el error permitido?",
+"_head": "En pocas ideas",
+"_items": [
+"Para decidir si un operacional vale para una aplicación, comprueba en orden : (1) ¿alcanza la…",
+"(2) ¿llega a esa amplitud y frecuencia sin limitar por slew rate? f_{max}=SR/(2π V_{p}).",
+"(3) ¿el offset (con la ganancia de continua) cabe en el error permitido?"
+]
 },
 {
 "t": "end",
@@ -1380,6 +1482,14 @@ window.REELS = [
 "say": "Vamos con fórmulas y conceptos que hay que saber · El amplificador operacional real. Ganancia de lazo cerrado con A_{OL} finita (no inversor): Producto ganancia-ancho de banda: Slew rate: donde V_{p} es la amplitud de pico de la salida. Si f>f_{máx}, una senoide sale triangular."
 },
 {
+"t": "img",
+"src": "reels-img/t5-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1487,15 +1597,20 @@ window.REELS = [
 "say": "Vamos con ancho de banda de un no inversor, paso a paso. Un operacional real tiene una ganancia que cae con la frecuencia. Con un modelo de un solo polo y el producto ganancia-ancho de banda (GBW), el ancho de banda en lazo cerrado sale directamente de la ganancia."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ancho de banda de un no…",
 "items": [
 "Un operacional real tiene una ganancia que cae con la frecuencia.",
-"Con un modelo de un solo polo y el producto ganancia-ancho de banda (GBW), el ancho de banda…"
+"Con un modelo de un solo polo y el producto ganancia-ancho de banda (GBW), el…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un operacional real tiene una ganancia que cae con la frecuencia. La segunda: con un modelo de un solo polo y el producto ganancia-ancho de banda (GBW), el ancho de banda en lazo cerrado sale directamente de la ganancia."
+"say": "La primera idea es esta: un operacional real tiene una ganancia que cae con la frecuencia. La segunda: con un modelo de un solo polo y el producto ganancia-ancho de banda (GBW), el ancho de banda en lazo cerrado sale directamente de la ganancia.",
+"_head": "En pocas ideas",
+"_items": [
+"Un operacional real tiene una ganancia que cae con la frecuencia.",
+"Con un modelo de un solo polo y el producto ganancia-ancho de banda (GBW), el ancho de banda…"
+]
 },
 {
 "t": "text",
@@ -1530,6 +1645,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: dibujar el diagrama de Bode asintótico de cualquier función de transferencia y diseñar filtros activos de primer orden.",
 "say": "En un minuto, lo esencial de diagramas de Bode y filtros. Objetivo: dibujar el diagrama de Bode asintótico de cualquier función de transferencia y diseñar filtros activos de primer orden."
+},
+{
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: aparecen la frecuencia de corte, las asíntotas y los valores exactos en tres frecuencias.",
+"say": "Mira esta figura del tema. Sube el paso: aparecen la frecuencia de corte, las asíntotas y los valores exactos en tres frecuencias."
 },
 {
 "t": "steps",
@@ -1572,16 +1695,22 @@ window.REELS = [
 "say": "Vamos con bode: dibujar una respuesta en frecuencia a mano. El diagrama de Bode representa el módulo (en dB) y la fase de G(jω) frente a la frecuencia (escala logarítmica). Se pone la función de transferencia en forma normalizada : constante K × ceros (1+jω/ω_{z}) / polos (1+jω/ω_{p}) × (jω)^{m}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Bode: dibujar una respuesta en…",
 "items": [
-"El diagrama de Bode representa el módulo (en dB) y la fase de G(jω) frente a la frecuencia…",
-"Se pone la función de transferencia en forma normalizada : constante K × ceros (1+jω/ω_{z}) /…",
-"Cada factor aporta una pieza sencilla y las piezas se suman en dB : la constante da 20log|K|…"
+"El diagrama de Bode representa el módulo (en dB) y la fase de G(jω) frente a la…",
+"Se pone la función de transferencia en forma normalizada : constante K × ceros…",
+"Cada factor aporta una pieza sencilla y las piezas se suman en dB : la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el diagrama de Bode representa el módulo (en dB) y la fase de G(jω) frente a la frecuencia (escala logarítmica). La segunda: se pone la función de transferencia en forma normalizada : constante K × ceros (1+jω/ω_{z}) / polos (1+jω/ω_{p}) × (jω)^{m}. Y la tercera: cada factor aporta una pieza sencilla y las piezas se suman en dB : la constante da 20log|K|; un polo simple deja plano hasta ω_{p} y luego baja −20 dB/década; un cero hace lo contrario (+20 dB/década); un polo en el origen es una recta de −20 dB/déc."
+"say": "La primera idea es esta: el diagrama de Bode representa el módulo (en dB) y la fase de G(jω) frente a la frecuencia (escala logarítmica). La segunda: se pone la función de transferencia en forma normalizada : constante K × ceros (1+jω/ω_{z}) / polos (1+jω/ω_{p}) × (jω)^{m}. Y la tercera: cada factor aporta una pieza sencilla y las piezas se suman en dB : la constante da 20log|K|; un polo simple deja plano hasta ω_{p} y luego baja −20 dB/década; un cero hace lo contrario (+20 dB/década); un polo en el origen es una recta de −20 dB/déc.",
+"_head": "En pocas ideas",
+"_items": [
+"El diagrama de Bode representa el módulo (en dB) y la fase de G(jω) frente a la frecuencia…",
+"Se pone la función de transferencia en forma normalizada : constante K × ceros (1+jω/ω_{z}) /…",
+"Cada factor aporta una pieza sencilla y las piezas se suman en dB : la constante da 20log|K|…"
+]
 },
 {
 "t": "end",
@@ -1611,15 +1740,20 @@ window.REELS = [
 "say": "Vamos con pasos para trazar y leer un Bode. Receta: (1) normaliza y localiza todas las frecuencias de corte, ordenadas; (2) el módulo inicial es 20log|K| (más la recta del origen si la hay); (3) recorre las frecuencias: en cada polo la pendiente baja 20 dB/déc, en cada cero sube 20; (4) corrige ±3 dB en cada corte si piden la curva real; (5) la fase es la suma de las de cada factor."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Pasos para trazar y leer un Bode",
 "items": [
-"Receta: (1) normaliza y localiza todas las frecuencias de corte, ordenadas; (2) el módulo…",
-"Aplicación a filtros: un RC paso bajo tiene f_{c}=1/(2π RC); un filtro activo inversor paso…"
+"Receta: (1) normaliza y localiza todas las frecuencias de corte, ordenadas; (2)…",
+"Aplicación a filtros: un RC paso bajo tiene f_{c}=1/(2π RC); un filtro activo…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: receta: (1) normaliza y localiza todas las frecuencias de corte, ordenadas; (2) el módulo inicial es 20log|K| (más la recta del origen si la hay); (3) recorre las frecuencias: en cada polo la pendiente baja 20 dB/déc, en cada cero sube 20; (4) corrige ±3 dB en cada corte si piden la curva real; (5) la fase es la suma de las de cada factor. La segunda: aplicación a filtros: un RC paso bajo tiene f_{c}=1/(2π RC); un filtro activo inversor paso bajo (C en paralelo con R_{2}) tiene ganancia -(R_{2}/R_{1})/(1+jω R_{2}C) y la misma frecuencia de corte 1/(2π R_{2}C), con la ganancia de continua que fije R_{2}/R_{1}."
+"say": "La primera idea es esta: receta: (1) normaliza y localiza todas las frecuencias de corte, ordenadas; (2) el módulo inicial es 20log|K| (más la recta del origen si la hay); (3) recorre las frecuencias: en cada polo la pendiente baja 20 dB/déc, en cada cero sube 20; (4) corrige ±3 dB en cada corte si piden la curva real; (5) la fase es la suma de las de cada factor. La segunda: aplicación a filtros: un RC paso bajo tiene f_{c}=1/(2π RC); un filtro activo inversor paso bajo (C en paralelo con R_{2}) tiene ganancia -(R_{2}/R_{1})/(1+jω R_{2}C) y la misma frecuencia de corte 1/(2π R_{2}C), con la ganancia de continua que fije R_{2}/R_{1}.",
+"_head": "En pocas ideas",
+"_items": [
+"Receta: (1) normaliza y localiza todas las frecuencias de corte, ordenadas; (2) el módulo…",
+"Aplicación a filtros: un RC paso bajo tiene f_{c}=1/(2π RC); un filtro activo inversor paso…"
+]
 },
 {
 "t": "end",
@@ -1741,6 +1875,14 @@ window.REELS = [
 "say": "Vamos con fórmulas y conceptos que hay que saber · Diagramas de Bode y filtros. Forma normalizada de una función de transferencia: Módulo y fase: |G|_{dB}=20log K+Σ20log|1+jω/ω_{z}|-Σ20log|1+jω/ω_{p}|; las fases se suman igual. Reglas de trazado: Elemento Pendiente Fase En ω_{c} Constante K 0 0° (o 180° si K<0) 20log|K| Polo simple −20 dB/déc 0° → −90° −3 dB, −45° Cero simple +20 dB/déc 0° → +90° +3 dB, +45° Polo en el origen −20 dB/déc siempre −90° constante 0 dB en ω=1 Cero en el origen +20 dB/déc siempre +90° constante 0 dB en ω=1 Frecuencia de corte de una red RC: f_{c}=1/(2π RC), ω_{c}=1/RC."
 },
 {
+"t": "img",
+"src": "reels-img/t6-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -1847,16 +1989,22 @@ window.REELS = [
 "say": "Vamos con diagrama de Bode de un filtro RC, paso a paso. Un filtro de primer orden se dibuja con dos asíntotas y un punto en la frecuencia de corte; aquí con números concretos. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Diagrama de Bode de un filtro…",
 "items": [
-"Un filtro de primer orden se dibuja con dos asíntotas y un punto en la frecuencia de corte…",
+"Un filtro de primer orden se dibuja con dos asíntotas y un punto en la…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un filtro de primer orden se dibuja con dos asíntotas y un punto en la frecuencia de corte; aquí con números concretos. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: un filtro de primer orden se dibuja con dos asíntotas y un punto en la frecuencia de corte; aquí con números concretos. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"Un filtro de primer orden se dibuja con dos asíntotas y un punto en la frecuencia de corte…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -1884,6 +2032,14 @@ window.REELS = [
 "d": 6,
 "cap": "Objetivo: caracterizar una red de dos puertas con parámetros z, y, h o g, elegir el juego adecuado y convertir entre ellos.",
 "say": "En un minuto, lo esencial de cuadripolos. Objetivo: caracterizar una red de dos puertas con parámetros z, y, h o g, elegir el juego adecuado y convertir entre ellos."
+},
+{
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "steps",
@@ -1926,16 +2082,22 @@ window.REELS = [
 "say": "Vamos con cuadripolo: tratar una red como una caja con dos puertos. Un cuadripolo es una red con dos puertos (entrada y salida) descrita sólo por lo que ocurre en los terminales: tensiones v_{1},v_{2} y corrientes i_{1},i_{2} (con el sentido «hacia dentro» en ambos puertos). Dos de estas cuatro magnitudes son las incógnitas y las otras dos los datos: según cuáles, hay distintos conjuntos de parámetros."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cuadripolo: tratar una red como…",
 "items": [
-"Un cuadripolo es una red con dos puertos (entrada y salida) descrita sólo por lo que ocurre en…",
-"Dos de estas cuatro magnitudes son las incógnitas y las otras dos los datos: según cuáles, hay…",
-"Parámetros z (impedancias, medidos con puertos en abierto): v_{1}=z_{11}i_{1}+z_{12}i_{2}…"
+"Un cuadripolo es una red con dos puertos (entrada y salida) descrita sólo por…",
+"Dos de estas cuatro magnitudes son las incógnitas y las otras dos los datos…",
+"Parámetros z (impedancias, medidos con puertos en abierto)…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un cuadripolo es una red con dos puertos (entrada y salida) descrita sólo por lo que ocurre en los terminales: tensiones v_{1},v_{2} y corrientes i_{1},i_{2} (con el sentido «hacia dentro» en ambos puertos). La segunda: dos de estas cuatro magnitudes son las incógnitas y las otras dos los datos: según cuáles, hay distintos conjuntos de parámetros. Y la tercera: parámetros z (impedancias, medidos con puertos en abierto): v_{1}=z_{11}i_{1}+z_{12}i_{2}, v_{2}=z_{21}i_{1}+z_{22}i_{2}."
+"say": "La primera idea es esta: un cuadripolo es una red con dos puertos (entrada y salida) descrita sólo por lo que ocurre en los terminales: tensiones v_{1},v_{2} y corrientes i_{1},i_{2} (con el sentido «hacia dentro» en ambos puertos). La segunda: dos de estas cuatro magnitudes son las incógnitas y las otras dos los datos: según cuáles, hay distintos conjuntos de parámetros. Y la tercera: parámetros z (impedancias, medidos con puertos en abierto): v_{1}=z_{11}i_{1}+z_{12}i_{2}, v_{2}=z_{21}i_{1}+z_{22}i_{2}.",
+"_head": "En pocas ideas",
+"_items": [
+"Un cuadripolo es una red con dos puertos (entrada y salida) descrita sólo por lo que ocurre en…",
+"Dos de estas cuatro magnitudes son las incógnitas y las otras dos los datos: según cuáles, hay…",
+"Parámetros z (impedancias, medidos con puertos en abierto): v_{1}=z_{11}i_{1}+z_{12}i_{2}…"
+]
 },
 {
 "t": "end",
@@ -1965,16 +2127,22 @@ window.REELS = [
 "say": "Vamos con cómo medir parámetros y cargar un cuadripolo. Cada parámetro se obtiene anulando una variable: z_{11}=v_{1}/i_{1} con i_{2}=0 (puerto 2 en abierto); y_{11}=i_{1}/v_{1} con v_{2}=0 (puerto 2 en cortocircuito); h_{21}=i_{2}/i_{1} con v_{2}=0. Para circuitos sencillos se obtienen por inspección (la red en T da z_{11}=R_{1}+R_{3}, z_{12}=z_{21}=R_{3}, z_{22}=R_{2}+R_{3})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo medir parámetros y cargar…",
 "items": [
-"Cada parámetro se obtiene anulando una variable: z_{11}=v_{1}/i_{1} con i_{2}=0 (puerto 2 en…",
-"Para circuitos sencillos se obtienen por inspección (la red en T da z_{11}=R_{1}+R_{3}…",
+"Cada parámetro se obtiene anulando una variable: z_{11}=v_{1}/i_{1} con i_{2}=0…",
+"Para circuitos sencillos se obtienen por inspección (la red en T da…",
 "Si el cuadripolo es recíproco , z_{12}=z_{21}."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cada parámetro se obtiene anulando una variable: z_{11}=v_{1}/i_{1} con i_{2}=0 (puerto 2 en abierto); y_{11}=i_{1}/v_{1} con v_{2}=0 (puerto 2 en cortocircuito); h_{21}=i_{2}/i_{1} con v_{2}=0. La segunda: para circuitos sencillos se obtienen por inspección (la red en T da z_{11}=R_{1}+R_{3}, z_{12}=z_{21}=R_{3}, z_{22}=R_{2}+R_{3}). Y la tercera: si el cuadripolo es recíproco, z_{12}=z_{21}."
+"say": "La primera idea es esta: cada parámetro se obtiene anulando una variable: z_{11}=v_{1}/i_{1} con i_{2}=0 (puerto 2 en abierto); y_{11}=i_{1}/v_{1} con v_{2}=0 (puerto 2 en cortocircuito); h_{21}=i_{2}/i_{1} con v_{2}=0. La segunda: para circuitos sencillos se obtienen por inspección (la red en T da z_{11}=R_{1}+R_{3}, z_{12}=z_{21}=R_{3}, z_{22}=R_{2}+R_{3}). Y la tercera: si el cuadripolo es recíproco, z_{12}=z_{21}.",
+"_head": "En pocas ideas",
+"_items": [
+"Cada parámetro se obtiene anulando una variable: z_{11}=v_{1}/i_{1} con i_{2}=0 (puerto 2 en…",
+"Para circuitos sencillos se obtienen por inspección (la red en T da z_{11}=R_{1}+R_{3}…",
+"Si el cuadripolo es recíproco , z_{12}=z_{21}."
+]
 },
 {
 "t": "end",
@@ -2257,16 +2425,22 @@ window.REELS = [
 "say": "Vamos con del transistor al modelo de pequeña señal. Para señales pequeñas el transistor bipolar se sustituye por un modelo lineal alrededor de su punto de trabajo. Todo depende de la corriente de colector en reposo I_{C}: la transconductancia g_{m}=I_{C}/V_{T} (con V_{T}≈26 mV a temperatura ambiente), la resistencia de emisor r_{e}=V_{T}/I_{E}≈26 mV/I_{E} y la resistencia de entrada r_{π}=β r_{e}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Del transistor al modelo de…",
 "items": [
-"Para señales pequeñas el transistor bipolar se sustituye por un modelo lineal alrededor de su…",
+"Para señales pequeñas el transistor bipolar se sustituye por un modelo lineal…",
 "Todo depende de la corriente de colector en reposo I_{C}: la transconductancia…",
 "Con ese modelo, un emisor común con R_{E} desacoplada tiene ganancia…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para señales pequeñas el transistor bipolar se sustituye por un modelo lineal alrededor de su punto de trabajo. La segunda: todo depende de la corriente de colector en reposo I_{C}: la transconductancia g_{m}=I_{C}/V_{T} (con V_{T}≈26 mV a temperatura ambiente), la resistencia de emisor r_{e}=V_{T}/I_{E}≈26 mV/I_{E} y la resistencia de entrada r_{π}=β r_{e}. Y la tercera: con ese modelo, un emisor común con R_{E} desacoplada tiene ganancia A_{v}≈-g_{m}R_{C}'=-R_{C}'/r_{e} (con R_{C}'=R_{C}‖R_{L}), impedancia de entrada R_{B}‖r_{π} y de salida ≈ R_{C}."
+"say": "La primera idea es esta: para señales pequeñas el transistor bipolar se sustituye por un modelo lineal alrededor de su punto de trabajo. La segunda: todo depende de la corriente de colector en reposo I_{C}: la transconductancia g_{m}=I_{C}/V_{T} (con V_{T}≈26 mV a temperatura ambiente), la resistencia de emisor r_{e}=V_{T}/I_{E}≈26 mV/I_{E} y la resistencia de entrada r_{π}=β r_{e}. Y la tercera: con ese modelo, un emisor común con R_{E} desacoplada tiene ganancia A_{v}≈-g_{m}R_{C}'=-R_{C}'/r_{e} (con R_{C}'=R_{C}‖R_{L}), impedancia de entrada R_{B}‖r_{π} y de salida ≈ R_{C}.",
+"_head": "En pocas ideas",
+"_items": [
+"Para señales pequeñas el transistor bipolar se sustituye por un modelo lineal alrededor de su…",
+"Todo depende de la corriente de colector en reposo I_{C}: la transconductancia…",
+"Con ese modelo, un emisor común con R_{E} desacoplada tiene ganancia…"
+]
 },
 {
 "t": "end",
@@ -2296,16 +2470,22 @@ window.REELS = [
 "say": "Vamos con respuesta en frecuencia: condensadores de acoplo y efecto Miller. Cada condensador forma, con la resistencia que «ve», un filtro paso alto con f=1/(2π R_{vista}C). Los de acoplo (entrada y salida) y el de desacoplo de emisor fijan la frecuencia de corte inferior f_{L}, que se toma como la mayor de las f_{i} (si una domina) o como √(Σ f_{i}^{2}) (si son parecidas)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Respuesta en frecuencia…",
 "items": [
-"Cada condensador forma, con la resistencia que «ve», un filtro paso alto con f=1/(2π…",
-"Los de acoplo (entrada y salida) y el de desacoplo de emisor fijan la frecuencia de corte…",
-"Para saber qué resistencia ve cada uno, apaga las fuentes y mira desde sus terminales : C_{s}…"
+"Cada condensador forma, con la resistencia que «ve», un filtro paso alto con…",
+"Los de acoplo (entrada y salida) y el de desacoplo de emisor fijan la…",
+"Para saber qué resistencia ve cada uno, apaga las fuentes y mira desde sus…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cada condensador forma, con la resistencia que «ve», un filtro paso alto con f=1/(2π R_{vista}C). La segunda: los de acoplo (entrada y salida) y el de desacoplo de emisor fijan la frecuencia de corte inferior f_{L}, que se toma como la mayor de las f_{i} (si una domina) o como √(Σ f_{i}^{2}) (si son parecidas). Y la tercera: para saber qué resistencia ve cada uno, apaga las fuentes y mira desde sus terminales : C_{s} ve R_{s}+(R_{B}‖r_{π}); C_{C} ve R_{C}+R_{L}; C_{E} ve R_{E}‖(r_{e}+(R_{s}‖R_{B})/β)."
+"say": "La primera idea es esta: cada condensador forma, con la resistencia que «ve», un filtro paso alto con f=1/(2π R_{vista}C). La segunda: los de acoplo (entrada y salida) y el de desacoplo de emisor fijan la frecuencia de corte inferior f_{L}, que se toma como la mayor de las f_{i} (si una domina) o como √(Σ f_{i}^{2}) (si son parecidas). Y la tercera: para saber qué resistencia ve cada uno, apaga las fuentes y mira desde sus terminales : C_{s} ve R_{s}+(R_{B}‖r_{π}); C_{C} ve R_{C}+R_{L}; C_{E} ve R_{E}‖(r_{e}+(R_{s}‖R_{B})/β).",
+"_head": "En pocas ideas",
+"_items": [
+"Cada condensador forma, con la resistencia que «ve», un filtro paso alto con f=1/(2π…",
+"Los de acoplo (entrada y salida) y el de desacoplo de emisor fijan la frecuencia de corte…",
+"Para saber qué resistencia ve cada uno, apaga las fuentes y mira desde sus terminales : C_{s}…"
+]
 },
 {
 "t": "end",
@@ -2431,6 +2611,14 @@ window.REELS = [
 "say": "Vamos con fórmulas y conceptos que hay que saber · Respuesta en frecuencia de…. Modelo del transistor en baja y media frecuencia (híbrido en Π simplificado): Emisor común (con R_{E} desacoplada): A_{v}≈-g_{m}R_{C}'=-(R_{C}')/(r_{e}), Z_{i}=R_{B}∥ r_{π}, Z_{o}≈ R_{C}. Frecuencia de corte inferior (método aproximado): y, si son del mismo orden, la aproximación mejor es f_{L}≈√(Σ f_{i}^{2})."
 },
 {
+"t": "img",
+"src": "reels-img/t8-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "tex",
 "label": "La fórmula clave",
 "tex": [
@@ -2538,16 +2726,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de modelo en pequeña señal del BJT y del FET. Objetivo: separar continua y alterna, calcular el punto de trabajo, sustituir el transistor por su modelo en pequeña señal y obtener ganancia, impedancia de entrada y de salida de las tres configuraciones básicas. Un amplificador con transistor trabaja en dos planos a la vez."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Modelo en pequeña señal del BJT…",
 "items": [
-"Objetivo: separar continua y alterna, calcular el punto de trabajo, sustituir el transistor…",
+"Objetivo: separar continua y alterna, calcular el punto de trabajo, sustituir…",
 "Un amplificador con transistor trabaja en dos planos a la vez .",
-"En continua, las resistencias de polarización fijan el punto de trabajo Q (I_{CQ}, V_{CEQ})…"
+"En continua, las resistencias de polarización fijan el punto de trabajo Q…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: separar continua y alterna, calcular el punto de trabajo, sustituir el transistor por su modelo en pequeña señal y obtener ganancia, impedancia de entrada y de salida de las tres configuraciones básicas. La segunda: un amplificador con transistor trabaja en dos planos a la vez. Y la tercera: en continua, las resistencias de polarización fijan el punto de trabajo Q (I_{CQ}, V_{CEQ}); en alterna, la señal pequeña monta encima y el transistor se comporta como un elemento lineal."
+"say": "La primera idea es esta: objetivo: separar continua y alterna, calcular el punto de trabajo, sustituir el transistor por su modelo en pequeña señal y obtener ganancia, impedancia de entrada y de salida de las tres configuraciones básicas. La segunda: un amplificador con transistor trabaja en dos planos a la vez. Y la tercera: en continua, las resistencias de polarización fijan el punto de trabajo Q (I_{CQ}, V_{CEQ}); en alterna, la señal pequeña monta encima y el transistor se comporta como un elemento lineal.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: separar continua y alterna, calcular el punto de trabajo, sustituir el transistor…",
+"Un amplificador con transistor trabaja en dos planos a la vez .",
+"En continua, las resistencias de polarización fijan el punto de trabajo Q (I_{CQ}, V_{CEQ})…"
+]
 },
 {
 "t": "end",
@@ -2589,16 +2783,22 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Ahí está todo el tema: la pendiente de la exponencial en Q es la transconductancia, y la pendiente depende de dónde esté Q. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Por qué se puede linealizar",
 "items": [
-"No es lineal, así que en principio no se le pueden aplicar las herramientas de circuitos…",
+"No es lineal, así que en principio no se le pueden aplicar las herramientas de…",
 "El truco es el desarrollo de Taylor alrededor del punto de trabajo.",
-"Ahí está todo el tema: la pendiente de la exponencial en Q es la transconductancia, y la…"
+"Ahí está todo el tema: la pendiente de la exponencial en Q es la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: no es lineal, así que en principio no se le pueden aplicar las herramientas de circuitos lineales. La segunda: el truco es el desarrollo de Taylor alrededor del punto de trabajo. Y la tercera: ahí está todo el tema: la pendiente de la exponencial en Q es la transconductancia, y la pendiente depende de dónde esté Q."
+"say": "La primera idea es esta: no es lineal, así que en principio no se le pueden aplicar las herramientas de circuitos lineales. La segunda: el truco es el desarrollo de Taylor alrededor del punto de trabajo. Y la tercera: ahí está todo el tema: la pendiente de la exponencial en Q es la transconductancia, y la pendiente depende de dónde esté Q.",
+"_head": "En pocas ideas",
+"_items": [
+"No es lineal, así que en principio no se le pueden aplicar las herramientas de circuitos…",
+"El truco es el desarrollo de Taylor alrededor del punto de trabajo.",
+"Ahí está todo el tema: la pendiente de la exponencial en Q es la transconductancia, y la…"
+]
 },
 {
 "t": "end",
@@ -2909,16 +3109,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de realimentación. Objetivo: entender qué mejora y qué empeora la realimentación negativa, manejar la fórmula de la ganancia realimentada, reconocer las cuatro topologías y saber cuándo un lazo se vuelve inestable. Realimentar es devolver a la entrada una parte de la salida."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Realimentación",
 "items": [
-"Objetivo: entender qué mejora y qué empeora la realimentación negativa, manejar la fórmula de…",
+"Objetivo: entender qué mejora y qué empeora la realimentación negativa, manejar…",
 "Realimentar es devolver a la entrada una parte de la salida .",
-"Si se devuelve restando, es realimentación negativa : la ganancia baja, pero casi todo lo…"
+"Si se devuelve restando, es realimentación negativa : la ganancia baja, pero…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: entender qué mejora y qué empeora la realimentación negativa, manejar la fórmula de la ganancia realimentada, reconocer las cuatro topologías y saber cuándo un lazo se vuelve inestable. La segunda: realimentar es devolver a la entrada una parte de la salida. Y la tercera: si se devuelve restando, es realimentación negativa : la ganancia baja, pero casi todo lo demás mejora."
+"say": "La primera idea es esta: objetivo: entender qué mejora y qué empeora la realimentación negativa, manejar la fórmula de la ganancia realimentada, reconocer las cuatro topologías y saber cuándo un lazo se vuelve inestable. La segunda: realimentar es devolver a la entrada una parte de la salida. Y la tercera: si se devuelve restando, es realimentación negativa : la ganancia baja, pero casi todo lo demás mejora.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: entender qué mejora y qué empeora la realimentación negativa, manejar la fórmula de…",
+"Realimentar es devolver a la entrada una parte de la salida .",
+"Si se devuelve restando, es realimentación negativa : la ganancia baja, pero casi todo lo…"
+]
 },
 {
 "t": "end",
@@ -2948,16 +3154,22 @@ window.REELS = [
 "say": "Vamos con qué compras y qué pagas. La realimentación negativa es el mejor negocio de la electrónica analógica: se entrega ganancia, que sobra, a cambio de todo lo que falta. El producto ganancia por ancho de banda se mantiene constante: A_{f}· BW_{f}=A· BW."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué compras y qué pagas",
 "items": [
-"La realimentación negativa es el mejor negocio de la electrónica analógica: se entrega…",
-"El producto ganancia por ancho de banda se mantiene constante: A_{f}· BW_{f}=A· BW.",
-"Por eso en la hoja de características de un operacional se da un único número, el GBW, y de…"
+"La realimentación negativa es el mejor negocio de la electrónica analógica: se…",
+"El producto ganancia por ancho de banda se mantiene constante: A_{f}· BW_{f}=A·…",
+"Por eso en la hoja de características de un operacional se da un único número…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la realimentación negativa es el mejor negocio de la electrónica analógica: se entrega ganancia, que sobra, a cambio de todo lo que falta. La segunda: el producto ganancia por ancho de banda se mantiene constante: A_{f}· BW_{f}=A· BW. Y la tercera: por eso en la hoja de características de un operacional se da un único número, el GBW, y de ahí se saca el ancho de banda de cualquier montaje: un AO con GBW = 1 MHz configurado con ganancia 100 llega a 10 kHz."
+"say": "La primera idea es esta: la realimentación negativa es el mejor negocio de la electrónica analógica: se entrega ganancia, que sobra, a cambio de todo lo que falta. La segunda: el producto ganancia por ancho de banda se mantiene constante: A_{f}· BW_{f}=A· BW. Y la tercera: por eso en la hoja de características de un operacional se da un único número, el GBW, y de ahí se saca el ancho de banda de cualquier montaje: un AO con GBW = 1 MHz configurado con ganancia 100 llega a 10 kHz.",
+"_head": "En pocas ideas",
+"_items": [
+"La realimentación negativa es el mejor negocio de la electrónica analógica: se entrega…",
+"El producto ganancia por ancho de banda se mantiene constante: A_{f}· BW_{f}=A· BW.",
+"Por eso en la hoja de características de un operacional se da un único número, el GBW, y de…"
+]
 },
 {
 "t": "text",
@@ -3043,15 +3255,20 @@ window.REELS = [
 "say": "Vamos con las cuatro topologías. Regla mnemotécnica: se estabiliza lo que se muestrea. Si muestreas tensión, la salida se vuelve una fuente de tensión ideal (Z baja); si muestreas corriente, se vuelve fuente de corriente (Z alta)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Las cuatro topologías",
 "items": [
 "Se clasifican por qué se muestrea en la salida y cómo se devuelve a la entrada.",
-"La regla es sencilla: lo que se muestrea se estabiliza, y la conexión en serie sube la…"
+"La regla es sencilla: lo que se muestrea se estabiliza, y la conexión en serie…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se clasifican por qué se muestrea en la salida y cómo se devuelve a la entrada. La segunda: la regla es sencilla: lo que se muestrea se estabiliza, y la conexión en serie sube la impedancia mientras que en paralelo la baja."
+"say": "La primera idea es esta: se clasifican por qué se muestrea en la salida y cómo se devuelve a la entrada. La segunda: la regla es sencilla: lo que se muestrea se estabiliza, y la conexión en serie sube la impedancia mientras que en paralelo la baja.",
+"_head": "En pocas ideas",
+"_items": [
+"Se clasifican por qué se muestrea en la salida y cómo se devuelve a la entrada.",
+"La regla es sencilla: lo que se muestrea se estabiliza, y la conexión en serie sube la…"
+]
 },
 {
 "t": "end",
@@ -3178,16 +3395,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de circuitos osciladores. Objetivo: aplicar el criterio de Barkhausen, calcular la frecuencia y la condición de arranque del oscilador de puente de Wien, del de desplazamiento de fase y de los LC, y conocer el oscilador de cristal y el 555. Un oscilador es un amplificador con realimentación positiva que genera una señal periódica sin que entre nada por la entrada."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Circuitos osciladores",
 "items": [
-"Objetivo: aplicar el criterio de Barkhausen, calcular la frecuencia y la condición de arranque…",
-"Un oscilador es un amplificador con realimentación positiva que genera una señal periódica sin…",
+"Objetivo: aplicar el criterio de Barkhausen, calcular la frecuencia y la…",
+"Un oscilador es un amplificador con realimentación positiva que genera una…",
 "Arranca con el propio ruido del circuito."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: aplicar el criterio de Barkhausen, calcular la frecuencia y la condición de arranque del oscilador de puente de Wien, del de desplazamiento de fase y de los LC, y conocer el oscilador de cristal y el 555. La segunda: un oscilador es un amplificador con realimentación positiva que genera una señal periódica sin que entre nada por la entrada. Y la tercera: arranca con el propio ruido del circuito."
+"say": "La primera idea es esta: objetivo: aplicar el criterio de Barkhausen, calcular la frecuencia y la condición de arranque del oscilador de puente de Wien, del de desplazamiento de fase y de los LC, y conocer el oscilador de cristal y el 555. La segunda: un oscilador es un amplificador con realimentación positiva que genera una señal periódica sin que entre nada por la entrada. Y la tercera: arranca con el propio ruido del circuito.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: aplicar el criterio de Barkhausen, calcular la frecuencia y la condición de arranque…",
+"Un oscilador es un amplificador con realimentación positiva que genera una señal periódica sin…",
+"Arranca con el propio ruido del circuito."
+]
 },
 {
 "t": "end",
@@ -3217,16 +3440,22 @@ window.REELS = [
 "say": "Vamos con cómo arranca algo que no tiene entrada. La pregunta natural es de dónde sale la primera señal. La respuesta es el ruido : cualquier resistencia genera ruido térmico en todas las frecuencias."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo arranca algo que no tiene…",
 "items": [
 "La pregunta natural es de dónde sale la primera señal.",
-"La respuesta es el ruido : cualquier resistencia genera ruido térmico en todas las frecuencias.",
-"El lazo amplifica solo la componente que cumple la condición de fase, y como |Aβ|>1 esa…"
+"La respuesta es el ruido : cualquier resistencia genera ruido térmico en todas…",
+"El lazo amplifica solo la componente que cumple la condición de fase, y como…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la pregunta natural es de dónde sale la primera señal. La segunda: la respuesta es el ruido : cualquier resistencia genera ruido térmico en todas las frecuencias. Y la tercera: el lazo amplifica solo la componente que cumple la condición de fase, y como |Aβ|>1 esa componente crece en cada vuelta."
+"say": "La primera idea es esta: la pregunta natural es de dónde sale la primera señal. La segunda: la respuesta es el ruido : cualquier resistencia genera ruido térmico en todas las frecuencias. Y la tercera: el lazo amplifica solo la componente que cumple la condición de fase, y como |Aβ|>1 esa componente crece en cada vuelta.",
+"_head": "En pocas ideas",
+"_items": [
+"La pregunta natural es de dónde sale la primera señal.",
+"La respuesta es el ruido : cualquier resistencia genera ruido térmico en todas las frecuencias.",
+"El lazo amplifica solo la componente que cumple la condición de fase, y como |Aβ|>1 esa…"
+]
 },
 {
 "t": "end",
@@ -3401,15 +3630,20 @@ window.REELS = [
 "say": "Ahora, la fórmula que tienes que dominar. Con dos células no funcionaría: cada RC no puede dar 90°, así que harían falta al menos tres. No la memorices sin más: piensa qué pasa si cambias cada término."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Oscilador de desplazamiento de…",
 "items": [
-"Necesita mucha más ganancia que el Wien y su pureza espectral es peor, pero usa solo…",
-"Con dos células no funcionaría: cada RC no puede dar 90°, así que harían falta al menos tres."
+"Necesita mucha más ganancia que el Wien y su pureza espectral es peor, pero usa…",
+"Con dos células no funcionaría: cada RC no puede dar 90°, así que harían falta…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: necesita mucha más ganancia que el Wien y su pureza espectral es peor, pero usa solo resistencias y condensadores iguales, lo que lo hace cómodo de montar. La segunda: con dos células no funcionaría: cada RC no puede dar 90°, así que harían falta al menos tres."
+"say": "La primera idea es esta: necesita mucha más ganancia que el Wien y su pureza espectral es peor, pero usa solo resistencias y condensadores iguales, lo que lo hace cómodo de montar. La segunda: con dos células no funcionaría: cada RC no puede dar 90°, así que harían falta al menos tres.",
+"_head": "En pocas ideas",
+"_items": [
+"Necesita mucha más ganancia que el Wien y su pureza espectral es peor, pero usa solo…",
+"Con dos células no funcionaría: cada RC no puede dar 90°, así que harían falta al menos tres."
+]
 },
 {
 "t": "end",
@@ -3563,16 +3797,22 @@ window.REELS = [
 "say": "En un minuto, lo esencial de amplificadores de potencia. Objetivo: clasificar las etapas de salida por su ángulo de conducción, calcular rendimiento y potencia disipada, entender la distorsión de cruce y dimensionar el disipador. Una etapa de potencia no busca ganancia de tensión, sino entregar corriente a una carga pequeña (un altavoz de 8 Ω, un motor) con el mejor rendimiento y sin destruirse por calor."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Amplificadores de potencia",
 "items": [
-"Objetivo: clasificar las etapas de salida por su ángulo de conducción, calcular rendimiento y…",
-"Una etapa de potencia no busca ganancia de tensión, sino entregar corriente a una carga…",
+"Objetivo: clasificar las etapas de salida por su ángulo de conducción, calcular…",
+"Una etapa de potencia no busca ganancia de tensión, sino entregar corriente a…",
 "Clase A: conduce los 360°."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: objetivo: clasificar las etapas de salida por su ángulo de conducción, calcular rendimiento y potencia disipada, entender la distorsión de cruce y dimensionar el disipador. La segunda: una etapa de potencia no busca ganancia de tensión, sino entregar corriente a una carga pequeña (un altavoz de 8 Ω, un motor) con el mejor rendimiento y sin destruirse por calor. Y la tercera: clase A: conduce los 360°."
+"say": "La primera idea es esta: objetivo: clasificar las etapas de salida por su ángulo de conducción, calcular rendimiento y potencia disipada, entender la distorsión de cruce y dimensionar el disipador. La segunda: una etapa de potencia no busca ganancia de tensión, sino entregar corriente a una carga pequeña (un altavoz de 8 Ω, un motor) con el mejor rendimiento y sin destruirse por calor. Y la tercera: clase A: conduce los 360°.",
+"_head": "En pocas ideas",
+"_items": [
+"Objetivo: clasificar las etapas de salida por su ángulo de conducción, calcular rendimiento y…",
+"Una etapa de potencia no busca ganancia de tensión, sino entregar corriente a una carga…",
+"Clase A: conduce los 360°."
+]
 },
 {
 "t": "end",
@@ -3602,16 +3842,22 @@ window.REELS = [
 "say": "Vamos con por qué la clase A es tan mala y aun así se usa. En clase A el transistor está polarizado en el centro de la recta de carga, así que consume I_{CQ} constantemente, haya señal o no. Sin señal, toda esa potencia se convierte en calor: el peor caso de disipación es con la entrada a cero."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Por qué la clase A es tan mala…",
 "items": [
-"En clase A el transistor está polarizado en el centro de la recta de carga, así que consume…",
-"Sin señal, toda esa potencia se convierte en calor: el peor caso de disipación es con la…",
-"A cambio, el transistor nunca se corta, así que no hay discontinuidades y la distorsión es…"
+"En clase A el transistor está polarizado en el centro de la recta de carga, así…",
+"Sin señal, toda esa potencia se convierte en calor: el peor caso de disipación…",
+"A cambio, el transistor nunca se corta, así que no hay discontinuidades y la…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en clase A el transistor está polarizado en el centro de la recta de carga, así que consume I_{CQ} constantemente, haya señal o no. La segunda: sin señal, toda esa potencia se convierte en calor: el peor caso de disipación es con la entrada a cero. Y la tercera: A cambio, el transistor nunca se corta, así que no hay discontinuidades y la distorsión es mínima."
+"say": "La primera idea es esta: en clase A el transistor está polarizado en el centro de la recta de carga, así que consume I_{CQ} constantemente, haya señal o no. La segunda: sin señal, toda esa potencia se convierte en calor: el peor caso de disipación es con la entrada a cero. Y la tercera: A cambio, el transistor nunca se corta, así que no hay discontinuidades y la distorsión es mínima.",
+"_head": "En pocas ideas",
+"_items": [
+"En clase A el transistor está polarizado en el centro de la recta de carga, así que consume…",
+"Sin señal, toda esa potencia se convierte en calor: el peor caso de disipación es con la…",
+"A cambio, el transistor nunca se corta, así que no hay discontinuidades y la distorsión es…"
+]
 },
 {
 "t": "end",
@@ -3641,16 +3887,22 @@ window.REELS = [
 "say": "Vamos con la distorsión de cruce, con números. En clase B pura, mientras |v_{in}|<0,7 V ninguno de los dos transistores conduce: la salida se queda plana. Ese escalón se nota muchísimo en señales pequeñas, porque su peso relativo crece al bajar la amplitud: con 10 V de pico es un 7 % de la onda, pero con 1 V de pico es el 70 %."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "La distorsión de cruce, con…",
 "items": [
-"En clase B pura, mientras |v_{in}|<0,7 V ninguno de los dos transistores conduce: la salida se…",
-"Ese escalón se nota muchísimo en señales pequeñas, porque su peso relativo crece al bajar la…",
-"La clase AB lo resuelve con una tensión de polarización de unos 1,2 V entre las dos bases (dos…"
+"En clase B pura, mientras |v_{in}|<0,7 V ninguno de los dos transistores…",
+"Ese escalón se nota muchísimo en señales pequeñas, porque su peso relativo…",
+"La clase AB lo resuelve con una tensión de polarización de unos 1,2 V entre las…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en clase B pura, mientras |v_{in}|<0,7 V ninguno de los dos transistores conduce: la salida se queda plana. La segunda: ese escalón se nota muchísimo en señales pequeñas, porque su peso relativo crece al bajar la amplitud: con 10 V de pico es un 7 % de la onda, pero con 1 V de pico es el 70 %. Y la tercera: la clase AB lo resuelve con una tensión de polarización de unos 1,2 V entre las dos bases (dos diodos, o un multiplicador de V_{BE}) que mantiene ambos transistores al borde de la conducción."
+"say": "La primera idea es esta: en clase B pura, mientras |v_{in}|<0,7 V ninguno de los dos transistores conduce: la salida se queda plana. La segunda: ese escalón se nota muchísimo en señales pequeñas, porque su peso relativo crece al bajar la amplitud: con 10 V de pico es un 7 % de la onda, pero con 1 V de pico es el 70 %. Y la tercera: la clase AB lo resuelve con una tensión de polarización de unos 1,2 V entre las dos bases (dos diodos, o un multiplicador de V_{BE}) que mantiene ambos transistores al borde de la conducción.",
+"_head": "En pocas ideas",
+"_items": [
+"En clase B pura, mientras |v_{in}|<0,7 V ninguno de los dos transistores conduce: la salida se…",
+"Ese escalón se nota muchísimo en señales pequeñas, porque su peso relativo crece al bajar la…",
+"La clase AB lo resuelve con una tensión de polarización de unos 1,2 V entre las dos bases (dos…"
+]
 },
 {
 "t": "text",
