@@ -122,13 +122,14 @@
       '.sug-todas{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}' +
       '.sug-g{margin:0 0 6px;font:600 .9em/1.4 var(--display);color:var(--fg)}' +
       '.sug-p{margin:10px 0 4px;font-size:.8em;color:var(--muted)}' +
+      '.sug-flot{position:fixed;left:16px;bottom:16px;z-index:60;background:var(--surface,#fff);box-shadow:0 4px 14px rgba(0,0,0,.18)}' +
       '.sug-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}' +
       '.sug-sup{font-size:.82em;font-weight:700;border:2px solid var(--warn,#b2482a);color:var(--warn,#b2482a);border-radius:999px;padding:8px 14px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}' +
       '.sug-pub{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}.sug-pub .tx{white-space:pre-line}' +
       '.sug-vacio{margin:14px 0 0;font-size:.84em;color:var(--muted)}' +
       '.sug .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;'+
       'clip:rect(0 0 0 0);white-space:nowrap;border:0}'+
-      '@media print{.sug{display:none!important}}';
+      '@media print{.sug,.sug-flot{display:none!important}}';
     document.head.appendChild(s);
   })();
 
@@ -280,10 +281,12 @@
       a.href = REPO + '/issues'; a.target = '_blank'; a.rel = 'noopener'; a.className = 'sug-sup';
       a.textContent = '🛡 Supervisar';
       sec.querySelector('.sug-f').appendChild(a);
+      var fl = a.cloneNode(true); fl.className = 'sug-sup sug-flot'; fl.setAttribute('aria-label', 'Supervisar sugerencias');
+      document.body.appendChild(fl);
       if (window.fetch) fetch('https://api.github.com/repos/helionacon-ui/GIEIA-UPCT/issues?labels=sugerencia&state=open&per_page=100')
         .then(function (r) { return r.ok ? r.json() : []; }).then(function (l) {
           var n = (l || []).filter(function (i) { return !(i.labels || []).some(function (x) { return x.name === 'aprobada'; }); }).length;
-          if (n) a.textContent = '🛡 Supervisar (' + n + ' por revisar)';
+          if (n) { a.textContent = '🛡 Supervisar (' + n + ' por revisar)'; fl.textContent = '🛡 ' + n; }
         })['catch'](function () {});
       if (m && m[1] === 'on') avisa('Modo supervisor activado en este navegador.');
     })();
