@@ -153,7 +153,6 @@
       '<input type="text" name="web" class="sug-hp" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<button type="button" class="pr sug-env">Enviar</button>' +
       '<button type="button" class="sug-add">Guardar solo aquí</button>' +
-      '<button type="button" class="sug-gh">Con mi cuenta de GitHub</button>' +
       '<button type="button" class="sug-ver"></button>' +
       '</div><p class="sug-ok" role="status"></p>' +
       '<div class="sug-todas" hidden></div>' +
@@ -290,7 +289,7 @@
         })['catch'](function () {});
       if (m && m[1] === 'on') avisa('Modo supervisor activado en este navegador.');
     })();
-    var bEnv = sec.querySelector('.sug-env'), bGh = sec.querySelector('.sug-gh'), hp = sec.querySelector('.sug-hp');
+    var bEnv = sec.querySelector('.sug-env'), hp = sec.querySelector('.sug-hp');
     function datos(t) { return { texto: t.slice(0, TOPE_TEXTO), tipo: etiqueta(tp.value), guia: guia(), pagina: pagina(),
       titulo: titulo(), url: location.origin + location.pathname }; }
     function porGitHub(t) {
@@ -301,9 +300,6 @@
       if (w) { try { w.opener = null; } catch (e) {} } else location.href = u;
       avisa('Se ha abierto GitHub con tu sugerencia escrita: pulsa «Create» para enviarla.');
     }
-    bGh.addEventListener('click', function () {
-      var t = tx.value.trim(); if (!t) { tx.focus(); avisa('Escribe primero qué mejorarías.'); return; } porGitHub(t);
-    });
     bEnv.addEventListener('click', function () {
       var t = tx.value.trim();
       if (t.length < 5) { tx.focus(); avisa('Escribe primero qué mejorarías.'); return; }
@@ -314,8 +310,8 @@
         .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
         .then(function (j) {
           if (j && j.ok) { tx.value = ''; ok.textContent = '¡Enviada! Gracias. Si se aprueba, aparecerá aquí debajo.'; }
-          else avisa((j && j.error) ? 'No se ha podido enviar: ' + j.error + '.' : 'No se ha podido enviar. Prueba «Con mi cuenta de GitHub».');
-        })['catch'](function () { avisa('Sin conexión con el servidor. Prueba más tarde o «Con mi cuenta de GitHub».'); })
+          else avisa((j && j.error) ? 'No se ha podido enviar: ' + j.error + '.' : 'No se ha podido enviar. Prueba de nuevo en un rato.');
+        })['catch'](function () { avisa('Sin conexión con el servidor. Prueba de nuevo en un rato.'); })
         .then(function () { bEnv.disabled = false; bEnv.textContent = 'Enviar'; });
     });
     /* sugerencias aprobadas (sugerencias.csv del repositorio del portal) */
