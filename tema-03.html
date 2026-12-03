@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2023-09">2023/24</time> (transparencias de las ocho unidades, apuntes, boletines de ejercicios resueltos, prácticas y exámenes de 2022 a 2024) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Electrónica Analógica</a><span class="sep">›</span><span>El amplificador operacional</span><span class="sep">›</span><span>T3 · Aplicaciones lineales del operacional</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">El amplificador operacional</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los amplificadores</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 El amplificador operacional ideal</a>
 <a aria-current="page" class="cur" href="tema-03.html" style="--tc:var(--c4)">T3 Aplicaciones lineales del operacional</a>
@@ -166,6 +168,25 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c4);--tcs:var(--c4s)">
 <div class="sh"><span aria-hidden="true" class="badge">3</span><div class="shx"><p class="kick">El amplificador operacional · Tema 3</p><h2 id="t3">Aplicaciones lineales del operacional</h2><div class="tags"><span class="tag">El amplificador operacional</span><span class="tag">1.er parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Un catálogo de circuitos con operacional:</b> Con unas pocas resistencias y condensadores el mismo operacional hace funciones distintas: inversor -R<sub>2</sub>/R<sub>1</sub>; no inversor 1+R<sub>2</sub>/R<sub>1</sub> (nunca…</li><li><b>Integrador, derivador e instrumentación:</b> En el integrador , un escalón de entrada V produce una rampa: v<sub>o</sub>=-V/RCt; si la rampa llega a la saturación, se queda ahí (hay que descargar C con…</li><li><b>Condiciones de estabilidad:</b> Una realimentación negativa puede volverse inestable si la fase del lazo llega a -180<sup>°</sup> con ganancia mayor que 1.</li></ul><div class="go"><a href="reels.html#r-t3-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t03"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 14 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(v_i\)</td><td>«uve sub i»</td><td>Tensión de entrada (señal).</td></tr>
+<tr><td class="sym">\(v_o\)</td><td>«uve sub o»</td><td>Tensión de salida.</td></tr>
+<tr><td class="sym">\(A_v\)</td><td>«a mayúscula sub uve»</td><td>Ganancia de tensión, \(v_o/v_i\).</td></tr>
+<tr><td class="sym">\(\mathrm{CMRR}\)</td><td>«ce eme erre erre»</td><td>Rechazo al modo común, \(A_d/A_{cm}\).</td></tr>
+<tr><td class="sym">\(V_{sat}\)</td><td>«uve sub sat»</td><td>Tensión de saturación de la salida.</td></tr>
+<tr><td class="sym">\(Z_i\)</td><td>«zeta sub i»</td><td>Impedancia de entrada.</td></tr>
+<tr><td class="sym">\(Z_L\)</td><td>«zeta sub ele»</td><td>Impedancia de carga.</td></tr>
+<tr><td class="sym">\(R_f\)</td><td>«erre sub efe»</td><td>Resistencia de realimentación.</td></tr>
+<tr><td class="sym">\(\omega\)</td><td>«omega»</td><td>Pulsación (rad/s).</td></tr>
+<tr><td class="sym">\(\mathrm{dB}\)</td><td>«decibelios»</td><td>Decibelios: \(20\log_{10}|A|\).</td></tr>
+<tr><td class="sym">\(\sum\)</td><td>«sumatorio de…»</td><td>Sumatorio: sumas el término para cada valor del índice, desde el de abajo hasta el de arriba.</td></tr>
+<tr><td class="sym">\(\int\)</td><td>«integral de…»</td><td>Integral: suma continua; el área bajo la curva entre los límites.</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-03">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> reconocer y calcular las configuraciones lineales clásicas: inversor, no inversor, seguidor, sumador, restador, integrador, derivador e instrumentación.</p><ul>
 <li>Todas las configuraciones de este tema se resuelven con las <b>mismas dos reglas</b>. Cambia el circuito, no el método: masa virtual (o cortocircuito virtual) y ecuación de nudo.</li>
 <li>El <b>inversor</b> da \(-R_2/R_1\), tiene impedancia de entrada \(R_1\) y permite ganancias menores que 1. El <b>no inversor</b> da \(1+R_2/R_1\), tiene impedancia de entrada infinita y <b>no puede</b> dar ganancia menor que 1.</li>

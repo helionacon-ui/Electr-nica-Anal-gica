@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2023-09">2023/24</time> (transparencias de las ocho unidades, apuntes, boletines de ejercicios resueltos, prácticas y exámenes de 2022 a 2024) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Electrónica Analógica</a><span class="sep">›</span><span>Transistores, realimentación y potencia</span><span class="sep">›</span><span>T12 · Amplificadores de potencia</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">El amplificador operacional</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los amplificadores</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 El amplificador operacional ideal</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Aplicaciones lineales del operacional</a>
@@ -166,6 +168,16 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c5);--tcs:var(--c5s)">
 <div class="sh"><span aria-hidden="true" class="badge">12</span><div class="shx"><p class="kick">Transistores, realimentación y potencia · Tema 12</p><h2 id="t12">Amplificadores de potencia</h2><div class="tags"><span class="tag">Transistores, realimentación y potencia</span><span class="tag">2.º parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Por qué la clase A es tan mala y aun así se usa:</b> En clase A el transistor está polarizado en el centro de la recta de carga, así que consume I<sub>CQ</sub> constantemente , haya señal o no.</li><li><b>La distorsión de cruce, con números:</b> En clase B pura, mientras |v<sub>in</sub>|&lt;0,7 V ninguno de los dos transistores conduce: la salida se queda plana.</li><li><b>Clase A: cuentas de rendimiento:</b> Consecuencia práctica: una etapa clase A de 10 W de salida necesita disipar unos 40 W en silencio .</li><li><b>Clase B push-pull:</b> Con excursión completa (V<sub>p</sub>=V<sub>CC</sub>) sale η=π/4=78,5%.</li></ul><div class="go"><a href="reels.html#r-t12-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t12"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 5 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(I_{CQ}\)</td><td>«i mayúscula sub CQ»</td><td>Corriente de colector en el punto de trabajo.</td></tr>
+<tr><td class="sym">\(V_{CC}\)</td><td>«uve sub CC»</td><td>Tensión de alimentación.</td></tr>
+<tr><td class="sym">\(V_p\)</td><td>«uve sub pe»</td><td>Tensión de pico.</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\max\)</td><td>«máximo»</td><td>El mayor de los valores.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-12">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> clasificar las etapas de salida por su ángulo de conducción, calcular rendimiento y potencia disipada, entender la distorsión de cruce y dimensionar el disipador.</p>
 <p class="lede">Una etapa de potencia no busca ganancia de tensión, sino <b>entregar corriente a una carga pequeña</b> (un altavoz de 8 Ω, un motor) con el mejor rendimiento y sin destruirse por calor.</p>
 <p class="run"><b>Clase A:</b> conduce los 360°. Lineal y limpia, pero rendimiento máximo del 25 % (50 % con acoplo por transformador) y <b>disipa el máximo en reposo</b>, sin señal.</p>

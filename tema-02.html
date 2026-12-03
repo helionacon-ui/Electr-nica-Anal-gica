@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2023-09">2023/24</time> (transparencias de las ocho unidades, apuntes, boletines de ejercicios resueltos, prácticas y exámenes de 2022 a 2024) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Electrónica Analógica</a><span class="sep">›</span><span>El amplificador operacional</span><span class="sep">›</span><span>T2 · El amplificador operacional ideal</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">El amplificador operacional</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Introducción a los amplificadores</a>
 <a aria-current="page" class="cur" href="tema-02.html" style="--tc:var(--c3)">T2 El amplificador operacional ideal</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Aplicaciones lineales del operacional</a>
@@ -166,6 +168,25 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c3);--tcs:var(--c3s)">
 <div class="sh"><span aria-hidden="true" class="badge">2</span><div class="shx"><p class="kick">El amplificador operacional · Tema 2</p><h2 id="t2">El amplificador operacional ideal</h2><div class="tags"><span class="tag">El amplificador operacional</span><span class="tag">1.er parcial</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>El amplificador operacional ideal en tres frases:</b> Un amplificador operacional es un amplificador diferencial de ganancia enorme: v<sub>o</sub>=A<sub>OL</sub>(v<sup>+</sup>-v<sup>-</sup>).</li><li><b>Cómo resolver cualquier circuito con las reglas de oro:</b> Receta: (1) comprueba que hay realimentación negativa (de la salida a la entrada -); (2) escribe la tensión en la entrada + (suele ser 0 o la señal)…</li><li><b>Reglas del operacional ideal:</b> Con realimentación negativa, las dos entradas del operacional tienen la misma tensión y las corrientes de entrada son nulas.</li></ul><div class="go"><a href="reels.html#r-t2-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t02"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 14 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(v_i\)</td><td>«uve sub i»</td><td>Tensión de entrada (señal).</td></tr>
+<tr><td class="sym">\(v_o\)</td><td>«uve sub o»</td><td>Tensión de salida.</td></tr>
+<tr><td class="sym">\(A_v\)</td><td>«a mayúscula sub uve»</td><td>Ganancia de tensión, \(v_o/v_i\).</td></tr>
+<tr><td class="sym">\(A_{OL}\)</td><td>«a mayúscula sub OL»</td><td>Ganancia en lazo abierto del operacional (muy grande).</td></tr>
+<tr><td class="sym">\(A_{CL}\)</td><td>«a mayúscula sub CL»</td><td>Ganancia en lazo cerrado (con realimentación).</td></tr>
+<tr><td class="sym">\(A_d\)</td><td>«a mayúscula sub de»</td><td>Ganancia diferencial.</td></tr>
+<tr><td class="sym">\(v_{cm}\)</td><td>«uve sub cm»</td><td>Tensión en modo común (media de las dos entradas).</td></tr>
+<tr><td class="sym">\(\mathrm{CMRR}\)</td><td>«ce eme erre erre»</td><td>Rechazo al modo común, \(A_d/A_{cm}\).</td></tr>
+<tr><td class="sym">\(V_{sat}\)</td><td>«uve sub sat»</td><td>Tensión de saturación de la salida.</td></tr>
+<tr><td class="sym">\(Z_i\)</td><td>«zeta sub i»</td><td>Impedancia de entrada.</td></tr>
+<tr><td class="sym">\(R_f\)</td><td>«erre sub efe»</td><td>Resistencia de realimentación.</td></tr>
+<tr><td class="sym">\(V_{CC}\)</td><td>«uve sub CC»</td><td>Tensión de alimentación.</td></tr>
+<tr><td class="sym">\(\mathrm{dB}\)</td><td>«decibelios»</td><td>Decibelios: \(20\log_{10}|A|\).</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-02">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> aplicar las dos reglas del AO ideal, reconocer la realimentación negativa y resolver cualquier circuito lineal con cortocircuito virtual.</p><ul>
 <li>El <b>amplificador operacional</b> es un amplificador diferencial de ganancia enorme: amplifica la <b>diferencia</b> entre sus dos entradas, \(v_o=A_{OL}(v^{+}-v^{-})\), con \(A_{OL}\) del orden de \(10^5\) a \(10^6\).</li>
 <li>El <b>AO ideal</b> se define por cuatro propiedades: ganancia en lazo abierto <b>infinita</b>, impedancia de entrada <b>infinita</b>, impedancia de salida <b>nula</b> y ancho de banda <b>infinito</b>. Ninguna es cierta, pero las cuatro son casi ciertas en la banda de trabajo habitual, y suponerlas simplifica enormemente el análisis.</li>
